@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>每日設計靈感誌｜DESIGN DAILY</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    :root {
+      --paper: #F6F4EF;
+      --surface: #FFFFFF;
+      --ink: #181715;
+      --muted: #6A655C;
+      --line: #DDD7CC;
+      --saved: #B44D36;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-editorial { font-family: Georgia, "Noto Serif TC", "Songti TC", serif; }
+    .font-mono-meta { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, monospace; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    .photo-frame {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: #ECE8DF;
+      aspect-ratio: 4 / 3;
+      cursor: zoom-in;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .photo-frame.hero {
+      aspect-ratio: 16 / 9;
+    }
+    .photo-frame:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(24, 23, 21, 0.08);
+    }
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .photo-frame:hover img { transform: scale(1.035); }
+
+    .entry-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+      transition: border-color 0.2s ease, box-shadow 0.25s ease;
+    }
+    .entry-card:hover {
+      border-color: #C4BCAD;
+      box-shadow: 0 8px 22px rgba(24, 23, 21, 0.04);
+    }
+
+    .cat-pill {
+      white-space: nowrap;
+      border: 1px solid var(--line);
+      color: var(--muted);
+      transition: all 0.16s ease;
+    }
+    .cat-pill:hover { border-color: var(--ink); color: var(--ink); }
+    .cat-pill.active { background: var(--ink); border-color: var(--ink); color: #F6F4EF; }
+
+    #lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: rgba(14, 13, 12, 0.94);
+      backdrop-filter: blur(8px);
+      padding: 16px;
+    }
+    #lightbox.open { display: flex; }
+
+    #toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(14px);
+      background: var(--ink);
+      color: #F6F4EF;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 120;
+    }
+    #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body class="min-h-screen">
+  <!-- Masthead -->
+  <header class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-5">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#181715] pb-5">
+      <div>
+        <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[11px] font-mono-meta tracking-[0.12em] uppercase text-[#6A655C] mb-2">
+          <span>DESIGN DAILY</span>
+          <span>·</span>
+          <span id="issue-date">載入中…</span>
+          <span>·</span>
+          <span>每日 17:00 CST 自動更新</span>
+        </div>
+        <h1 class="font-editorial text-3xl sm:text-5xl font-normal tracking-tight text-[#181715]">
+          每日設計靈感誌
+        </h1>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2 shrink-0">
+        <!-- 日期切換 -->
+        <select id="archive-select" aria-label="切換歷史期數"
+          class="px-3 py-2 rounded-full border border-[#DDD7CC] bg-white text-xs text-[#181715] focus:outline-none focus:border-[#181715] cursor-pointer">
+          <option value="latest">最新一期</option>
+        </select>
+
+        <!-- 收藏篩選 -->
+        <button id="saved-toggle" type="button"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border border-[#DDD7CC] bg-white text-xs font-medium text-[#181715] hover:border-[#181715] transition cursor-pointer">
+          <span>收藏</span>
+          <span id="saved-count" class="font-mono-meta text-[11px] px-1.5 py-0.5 rounded-full bg-[#EFECE5]">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Navigation -->
+  <nav class="sticky top-0 z-40 bg-[#F6F4EF]/95 backdrop-blur-md border-b border-[#DDD7CC]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+      <div id="category-tabs" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar"></div>
+
+      <div class="relative w-full lg:w-56 shrink-0">
+        <input id="search-input" type="search" placeholder="搜尋作品、來源或關鍵字…"
+          class="w-full px-3.5 py-1.5 rounded-full border border-[#DDD7CC] bg-white text-sm text-[#181715] placeholder:text-[#8E887D] focus:outline-none focus:border-[#181715]" />
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Feed -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+    <div class="flex items-center justify-between text-xs text-[#6A655C] mb-6">
+      <span id="result-summary">載入資料中…</span>
+      <span class="hidden sm:inline">點擊任一圖片可放大檢視（支援鍵盤 ← → Esc）</span>
+    </div>
+
+    <div id="feed-container" class="space-y-12"></div>
+
+    <div id="empty-state" class="hidden py-20 text-center border border-dashed border-[#DDD7CC] rounded-2xl bg-white/60">
+      <p class="font-editorial text-xl text-[#181715] mb-2">目前沒有符合條件的作品</p>
+      <button id="reset-filters" type="button"
+        class="mt-3 px-4 py-2 rounded-full bg-[#181715] text-[#F6F4EF] text-sm cursor-pointer">
+        顯示全部
+      </button>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="max-w-6xl mx-auto px-4 sm:px-6 py-8 border-t border-[#DDD7CC] text-xs text-[#6A655C] flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+    <span>圖片與原文版權皆歸各原創設計師、攝影師與媒體來源所有。</span>
+    <span id="updated-at" class="font-mono-meta"></span>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" role="dialog" aria-modal="true">
+    <button id="lb-close" type="button" aria-label="關閉"
+      class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white text-lg cursor-pointer">×</button>
+    <button id="lb-prev" type="button" aria-label="上一張"
+      class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white text-xl cursor-pointer">‹</button>
+    <button id="lb-next" type="button" aria-label="下一張"
+      class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white text-xl cursor-pointer">›</button>
+
+    <div class="w-full max-w-5xl mx-auto flex flex-col gap-3 px-2 sm:px-8">
+      <div class="relative w-full max-h-[74vh] flex items-center justify-center">
+        <img id="lb-img" src="" alt="" class="max-w-full max-h-[74vh] rounded-lg object-contain shadow-2xl" />
+      </div>
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-white px-1">
+        <div>
+          <div id="lb-title" class="font-editorial text-lg"></div>
+          <div id="lb-meta" class="text-xs text-white/65"></div>
+        </div>
+        <a id="lb-link" href="#" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white text-[#181715] text-xs font-medium shrink-0 self-start sm:self-center">
+          前往原始作品頁 ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" role="status"></div>
+
+  <script>
+    const SAVED_KEY = "design_daily_bookmarks_v2";
+    const state = {
+      categories: [],
+      items: [],
+      activeCat: "all",
+      search: "",
+      onlySaved: false,
+      saved: loadSavedMap(), // { [id]: item } 保留收藏的完整資訊以跨日瀏覽
+      lbList: [],            // [{ src, title, meta, url }]
+      lbIdx: 0
+    };
+
+    function loadSavedMap() {
+      try {
+        return JSON.parse(localStorage.getItem(SAVED_KEY) || "{}") || {};
+      } catch {
+        return {};
+      }
+    }
+    function saveMap() {
+      try {
+        localStorage.setItem(SAVED_KEY, JSON.stringify(state.saved));
+      } catch {}
+    }
+
+    function escapeHtml(s) {
+      return String(s ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    let toastTimer = null;
+    function toast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 1800);
+    }
+
+    function getVisibleItems() {
+      const source = state.onlySaved ? Object.values(state.saved) : state.items;
+      const q = state.search.trim().toLowerCase();
+      return source.filter(it => {
+        if (!state.onlySaved && state.activeCat !== "all" && it.cat !== state.activeCat) return false;
+        if (!q) return true;
+        return [it.title, it.source, it.desc].join(" ").toLowerCase().includes(q);
+      });
+    }
+
+    function renderTabs() {
+      const el = document.getElementById("category-tabs");
+      let html = `
+        <button type="button" data-cat="all"
+          class="cat-pill px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer ${state.activeCat === "all" && !state.onlySaved ? "active" : ""}">
+          全部 <span class="opacity-65 font-mono-meta ml-0.5">${state.items.length}</span>
+        </button>
+      `;
+      for (const c of state.categories) {
+        const count = state.items.filter(i => i.cat === c.id).length;
+        html += `
+          <button type="button" data-cat="${escapeHtml(c.id)}"
+            class="cat-pill px-3 py-1.5 rounded-full text-xs font-medium cursor-pointer ${state.activeCat === c.id && !state.onlySaved ? "active" : ""}">
+            ${escapeHtml(c.name)} <span class="opacity-65 font-mono-meta ml-0.5">${count}</span>
+          </button>
+        `;
+      }
+      el.innerHTML = html;
+      el.querySelectorAll("[data-cat]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.activeCat = btn.dataset.cat;
+          state.onlySaved = false;
+          render();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+    }
+
+    function renderFeed() {
+      const list = getVisibleItems();
+      const container = document.getElementById("feed-container");
+      const empty = document.getElementById("empty-state");
+      document.getElementById("saved-count").textContent = String(Object.keys(state.saved).length);
+      document.getElementById("saved-toggle").classList.toggle("border-[#B44D36]", state.onlySaved);
+      document.getElementById("saved-toggle").classList.toggle("text-[#B44D36]", state.onlySaved);
+      document.getElementById("result-summary").textContent = state.onlySaved
+        ? `我的收藏：${list.length} 則`
+        : `顯示 ${list.length} / ${state.items.length} 則作品`;
+
+      if (!list.length) {
+        container.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+      empty.classList.add("hidden");
+
+      // 重建 Lightbox 佇列，讓 ← → 可連續翻閱當前畫面所有真實圖片
+      state.lbList = [];
+      const catLookup = Object.fromEntries(state.categories.map(c => [c.id, c]));
+
+      const groups = [];
+      for (const c of state.categories) {
+        const sub = list.filter(i => i.cat === c.id);
+        if (sub.length) groups.push({ c, sub });
+      }
+      if (!groups.length && state.onlySaved) {
+        groups.push({ c: { id: "saved", name: "我的收藏", en: "Saved", subtitle: "跨期數儲存的視覺參考" }, sub: list });
+      }
+
+      let html = "";
+      for (const { c, sub } of groups) {
+        html += `
+          <section>
+            <div class="flex items-baseline justify-between border-b border-[#181715] pb-2 mb-5">
+              <div>
+                <h2 class="font-editorial text-2xl sm:text-3xl text-[#181715]">
+                  ${escapeHtml(c.name)}
+                  <span class="ml-2 text-xs font-mono-meta tracking-[0.12em] uppercase text-[#6A655C]">${escapeHtml(c.en || "")}</span>
+                </h2>
+                ${c.subtitle ? `<p class="text-xs text-[#6A655C] mt-1">${escapeHtml(c.subtitle)}</p>` : ""}
+              </div>
+              <span class="font-mono-meta text-xs text-[#6A655C]">${sub.length} 則</span>
+            </div>
+            <div class="space-y-6">
+              ${sub.map(item => {
+                const imgs = Array.isArray(item.images) ? item.images.filter(Boolean) : [];
+                const isPair = imgs.length >= 2;
+                const isSaved = Boolean(state.saved[item.id]);
+                const catName = (catLookup[item.cat] && catLookup[item.cat].name) || c.name;
+
+                const imgHtml = imgs.slice(0, 2).map((src, idx) => {
+                  const lbPos = state.lbList.length;
+                  state.lbList.push({
+                    src,
+                    title: item.title,
+                    meta: `${catName} · ${item.source}（圖 ${idx + 1}/${Math.min(imgs.length, 2)}）`,
+                    url: item.url
+                  });
+                  return `
+                    <div class="photo-frame ${isPair ? "" : "hero"}" data-lb="${lbPos}">
+                      <img src="${escapeHtml(src)}" alt="${escapeHtml(item.title)}" loading="lazy" referrerpolicy="no-referrer" />
+                    </div>
+                  `;
+                }).join("");
+
+                return `
+                  <article class="entry-card flex flex-col gap-4">
+                    <div class="flex items-start justify-between gap-3">
+                      <div class="min-w-0">
+                        <div class="text-[11px] font-mono-meta text-[#6A655C] mb-1">
+                          ${escapeHtml(catName)} · ${escapeHtml(item.source)}
+                        </div>
+                        <h3 class="font-editorial text-lg sm:text-[22px] leading-snug text-[#181715]">
+                          ${escapeHtml(item.title)}
+                        </h3>
+                      </div>
+                      <button type="button" data-save="${escapeHtml(item.id)}" aria-label="收藏"
+                        class="shrink-0 w-9 h-9 rounded-full border flex items-center justify-center transition cursor-pointer ${
+                          isSaved ? "border-[#B44D36] bg-[#FDF5F3] text-[#B44D36]" : "border-[#DDD7CC] text-[#6A655C] hover:border-[#181715]"
+                        }">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="${isSaved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.8">
+                          <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                      </button>
+                    </div>
+
+                    <div class="grid ${isPair ? "grid-cols-1 sm:grid-cols-2" : "grid-cols-1"} gap-3">
+                      ${imgHtml}
+                    </div>
+
+                    <p class="text-[14px] sm:text-[15px] text-[#2F2D29] leading-[1.78]">
+                      ${escapeHtml(item.desc)}
+                    </p>
+
+                    <div class="flex items-center justify-between pt-3 border-t border-[#ECE7DE] text-xs">
+                      <span class="text-[#6A655C]">來源：${escapeHtml(item.source)}</span>
+                      <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer"
+                        class="font-medium text-[#181715] hover:underline underline-offset-4">
+                        前往原始作品頁 ↗
+                      </a>
+                    </div>
+                  </article>
+                `;
+              }).join("")}
+            </div>
+          </section>
+        `;
+      }
+
+      container.innerHTML = html;
+
+      container.querySelectorAll("[data-lb]").forEach(el => {
+        el.addEventListener("click", () => openLightbox(Number(el.dataset.lb)));
+      });
+      container.querySelectorAll("[data-save]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = btn.dataset.save;
+          if (state.saved[id]) {
+            delete state.saved[id];
+            toast("已從收藏移除");
+          } else {
+            const found = state.items.find(i => i.id === id);
+            if (found) state.saved[id] = found;
+            toast("已加入我的收藏");
+          }
+          saveMap();
+          renderFeed();
+        });
+      });
+    }
+
+    function render() {
+      renderTabs();
+      renderFeed();
+    }
+
+    function openLightbox(idx) {
+      if (!state.lbList.length) return;
+      state.lbIdx = idx;
+      document.getElementById("lightbox").classList.add("open");
+      document.body.style.overflow = "hidden";
+      updateLightbox();
+    }
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+    function updateLightbox() {
+      const it = state.lbList[state.lbIdx];
+      if (!it) return;
+      document.getElementById("lb-img").src = it.src;
+      document.getElementById("lb-img").alt = it.title;
+      document.getElementById("lb-title").textContent = it.title;
+      document.getElementById("lb-meta").textContent = it.meta;
+      document.getElementById("lb-link").href = it.url;
+    }
+    function stepLightbox(delta) {
+      if (!state.lbList.length) return;
+      state.lbIdx = (state.lbIdx + delta + state.lbList.length) % state.lbList.length;
+      updateLightbox();
+    }
+
+    async function loadIssue(path) {
+      try {
+        const res = await fetch(path + "?t=" + Date.now());
+        if (!res.ok) throw new Error("無法載入資料");
+        const data = await res.json();
+        state.categories = data.categories || [];
+        state.items = data.items || [];
+        document.getElementById("issue-date").textContent = data.date || "";
+        document.getElementById("updated-at").textContent = data.updatedAt ? `更新時間：${data.updatedAt}` : "";
+        render();
+      } catch (e) {
+        document.getElementById("result-summary").textContent = "尚未產生今日資料，請先在 GitHub Actions 執行一次工作流程。";
+      }
+    }
+
+    async function initArchive() {
+      const sel = document.getElementById("archive-select");
+      try {
+        const res = await fetch("./data/index.json?t=" + Date.now());
+        if (!res.ok) return;
+        const idx = await res.json();
+        sel.innerHTML = (idx.dates || []).map((d, i) =>
+          `<option value="${escapeHtml(d)}">${escapeHtml(d)}${i === 0 ? "（最新）" : ""}</option>`
+        ).join("");
+      } catch {}
+      sel.addEventListener("change", () => {
+        const d = sel.value;
+        loadIssue(d === "latest" ? "./data/latest.json" : `./data/archive/${d}.json`);
+      });
+    }
+
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      state.search = e.target.value;
+      renderFeed();
+    });
+    document.getElementById("saved-toggle").addEventListener("click", () => {
+      state.onlySaved = !state.onlySaved;
+      render();
+    });
+    document.getElementById("reset-filters").addEventListener("click", () => {
+      state.activeCat = "all";
+      state.search = "";
+      state.onlySaved = false;
+      document.getElementById("search-input").value = "";
+      render();
+    });
+    document.getElementById("lb-close").addEventListener("click", closeLightbox);
+    document.getElementById("lb-prev").addEventListener("click", () => stepLightbox(-1));
+    document.getElementById("lb-next").addEventListener("click", () => stepLightbox(1));
+    document.getElementById("lightbox").addEventListener("click", (e) => {
+      if (e.target.id === "lightbox") closeLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (!document.getElementById("lightbox").classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      if (e.key === "ArrowRight") stepLightbox(1);
+    });
+
+    initArchive();
+    loadIssue("./data/latest.json");
+  </script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+{
+  "categories": [
+    {
+      "id": "fashion",
+      "name": "時尚設計",
+      "en": "Fashion Design",
+      "subtitle": "伸展台輪廓、材質實驗與服裝結構",
+      "limit": 5,
+      "exclude_keywords": ["earnings", "quarterly", "stock", "ipo", "acquisition", "ceo resigns", "lawsuit"],
+      "feeds": [
+        { "name": "Wallpaper* Fashion", "url": "https://www.wallpaper.com/feeds/tag/fashion" },
+        { "name": "Hypebeast Fashion", "url": "https://hypebeast.com/fashion/feed" },
+        { "name": "Dezeen Fashion", "url": "https://www.dezeen.com/design/fashion/feed/" },
+        { "name": "It's Nice That Fashion", "url": "https://www.itsnicethat.com/rss/fashion" }
+      ]
+    },
+    {
+      "id": "photography",
+      "name": "攝影",
+      "en": "Photography",
+      "subtitle": "光影敘事、當代肖像與底片質感",
+      "limit": 5,
+      "exclude_keywords": ["camera rumor", "lens price", "firmware", "discount", "black friday", "deal"],
+      "feeds": [
+        { "name": "Colossal Photography", "url": "https://www.thisiscolossal.com/category/photography/feed/" },
+        { "name": "It's Nice That Photography", "url": "https://www.itsnicethat.com/rss/photography" },
+        { "name": "Aperture", "url": "https://aperture.org/feed/" },
+        { "name": "Booooooom Photo", "url": "https://www.booooooom.com/category/photography/feed/" }
+      ]
+    },
+    {
+      "id": "graphic",
+      "name": "平面設計",
+      "en": "Graphic Design",
+      "subtitle": "純視覺品牌識別、包裝與排版作品（排除新聞、評論與研究）",
+      "limit": 5,
+      "exclude_keywords": [
+        "survey", "report", "study", "research", "trend", "opinion", "news",
+        "best of", "year in review", "top 10", "annual", "interview", "podcast",
+        "conference", "award winner", "layoff", "acquisition", "ai debate", "copyright"
+      ],
+      "feeds": [
+        { "name": "BP&O", "url": "https://bpando.org/feed/" },
+        { "name": "Mindsparkle Mag", "url": "https://mindsparklemag.com/feed/" },
+        { "name": "The Brand Identity", "url": "https://the-brandidentity.com/feed" },
+        { "name": "It's Nice That Graphic Design", "url": "https://www.itsnicethat.com/rss/graphic-design" }
+      ]
+    },
+    {
+      "id": "architecture",
+      "name": "建築設計",
+      "en": "Architecture",
+      "subtitle": "公共地標、量體雕塑與構造肌理",
+      "limit": 5,
+      "exclude_keywords": ["roundup", "top 10", "best of", "competition winners", "podcast"],
+      "feeds": [
+        { "name": "ArchDaily", "url": "https://www.archdaily.com/feed/rss/" },
+        { "name": "Dezeen Architecture", "url": "https://www.dezeen.com/architecture/feed/" },
+        { "name": "Designboom Architecture", "url": "https://www.designboom.com/architecture/feed/" }
+      ]
+    },
+    {
+      "id": "interior",
+      "name": "室內設計",
+      "en": "Interior Design",
+      "subtitle": "空間動線、自然光與異材質對話",
+      "limit": 5,
+      "exclude_keywords": ["top 10", "best of", "roundup", "trend report", "product launch"],
+      "feeds": [
+        { "name": "Dezeen Interiors", "url": "https://www.dezeen.com/interiors/feed/" },
+        { "name": "ArchDaily Interiors", "url": "https://www.archdaily.com/search/projects/categories/interiors/feed" },
+        { "name": "Designboom Interiors", "url": "https://www.designboom.com/interiors/feed/" }
+      ]
+    },
+    {
+      "id": "mv",
+      "name": "MV 與短片創作",
+      "en": "Music Video & Film",
+      "subtitle": "鏡位調度、舞台光束與視覺節奏",
+      "limit": 5,
+      "exclude_keywords": ["box office", "streaming chart", "earnings", "lawsuit"],
+      "feeds": [
+        { "name": "Promonews", "url": "https://www.promonews.tv/rss.xml" },
+        { "name": "Booooooom TV", "url": "https://tv.booooooom.com/feed/" },
+        { "name": "It's Nice That Film", "url": "https://www.itsnicethat.com/rss/film" }
+      ]
+    },
+    {
+      "id": "ai_film",
+      "name": "AI 影片",
+      "en": "AI Cinema",
+      "subtitle": "生成式短片敘事、超現實美術與光影氛圍",
+      "limit": 5,
+      "exclude_keywords": ["valuation", "funding", "stock", "earnings", "policy", "senate", "lawsuit"],
+      "feeds": [
+        { "name": "Curious Refuge", "url": "https://curiousrefuge.com/blog?format=rss" },
+        { "name": "It's Nice That Digital", "url": "https://www.itsnicethat.com/rss/digital" },
+        { "name": "Creative Bloq AI", "url": "https://www.creativebloq.com/feeds/tag/ai" }
+      ]
+    },
+    {
+      "id": "installation",
+      "name": "裝置藝術",
+      "en": "Installation Art",
+      "subtitle": "空間介入、感官環境與公共雕塑",
+      "limit": 5,
+      "exclude_keywords": ["auction price", "art market", "top 10", "best of"],
+      "feeds": [
+        { "name": "Colossal Installation", "url": "https://www.thisiscolossal.com/category/art/installations/feed/" },
+        { "name": "Designboom Art", "url": "https://www.designboom.com/art/feed/" },
+        { "name": "Dezeen Art", "url": "https://www.dezeen.com/art/feed/" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "date": "尚未首次執行",
+  "updatedAt": "請先在 GitHub Actions 執行「每日更新設計靈感誌」",
+  "categories": [
+    { "id": "fashion", "name": "時尚設計", "en": "Fashion Design", "subtitle": "伸展台輪廓、材質實驗與服裝結構" },
+    { "id": "photography", "name": "攝影", "en": "Photography", "subtitle": "光影敘事、當代肖像與底片質感" },
+    { "id": "graphic", "name": "平面設計", "en": "Graphic Design", "subtitle": "純視覺品牌識別、包裝與排版作品（排除新聞、評論與研究）" },
+    { "id": "architecture", "name": "建築設計", "en": "Architecture", "subtitle": "公共地標、量體雕塑與構造肌理" },
+    { "id": "interior", "name": "室內設計", "en": "Interior Design", "subtitle": "空間動線、自然光與異材質對話" },
+    { "id": "mv", "name": "MV 與短片創作", "en": "Music Video & Film", "subtitle": "鏡位調度、舞台光束與視覺節奏" },
+    { "id": "ai_film", "name": "AI 影片", "en": "AI Cinema", "subtitle": "生成式短片敘事、超現實美術與光影氛圍" },
+    { "id": "installation", "name": "裝置藝術", "en": "Installation Art", "subtitle": "空間介入、感官環境與公共雕塑" }
+  ],
+  "items": []
+}
