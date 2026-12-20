@@ -1,0 +1,51 @@
+name: 每日更新設計靈感誌
+
+on:
+  schedule:
+    # 每天 UTC 09:00 = 台灣時間下午 17:00
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 取得專案程式碼
+        uses: actions/checkout@v4
+
+      - name: 安裝 Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: 安裝相依套件
+        run: pip install -r requirements.txt
+
+      - name: 抓取最新 RSS、真實圖片並生成說明
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash
+        run: python scripts/fetch_and_build.py
+
+      - name: 將最新資料存回倉庫
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/
+          git diff --staged --quiet || git commit -m "chore: daily update $(TZ=Asia/Taipei date +%Y-%m-%d)"
+          git push
+
+      - name: 上傳 GitHub Pages 靜態檔案
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: 部署至 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
