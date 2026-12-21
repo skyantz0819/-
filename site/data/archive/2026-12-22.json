@@ -1,0 +1,292 @@
+{
+  "date": "2026-12-22",
+  "updatedAt": "2026.12.22 02:23 CST",
+  "categories": [
+    {
+      "id": "fashion",
+      "name": "時尚設計",
+      "en": "Fashion Design",
+      "subtitle": "伸展台輪廓、材質實驗與服裝結構"
+    },
+    {
+      "id": "photography",
+      "name": "攝影",
+      "en": "Photography",
+      "subtitle": "光影敘事、當代肖像與底片質感"
+    },
+    {
+      "id": "graphic",
+      "name": "平面設計",
+      "en": "Graphic Design",
+      "subtitle": "純視覺品牌識別、包裝與排版作品（排除新聞、評論與研究）"
+    },
+    {
+      "id": "architecture",
+      "name": "建築設計",
+      "en": "Architecture",
+      "subtitle": "公共地標、量體雕塑與構造肌理"
+    },
+    {
+      "id": "interior",
+      "name": "室內設計",
+      "en": "Interior Design",
+      "subtitle": "空間動線、自然光與異材質對話"
+    },
+    {
+      "id": "mv",
+      "name": "MV 與短片創作",
+      "en": "Music Video & Film",
+      "subtitle": "鏡位調度、舞台光束與視覺節奏"
+    },
+    {
+      "id": "ai_film",
+      "name": "AI 影片",
+      "en": "AI Cinema",
+      "subtitle": "生成式短片敘事、超現實美術與光影氛圍"
+    },
+    {
+      "id": "installation",
+      "name": "裝置藝術",
+      "en": "Installation Art",
+      "subtitle": "空間介入、感官環境與公共雕塑"
+    }
+  ],
+  "items": [
+    {
+      "id": "e3f4b1ce4a",
+      "index": 1,
+      "cat": "fashion",
+      "title": "The grooming trends that shaped New York Fashion Week S/S 2014",
+      "source": "Wallpaper* Fashion",
+      "url": "https://www.wallpaper.com/fashion/the-grooming-trends-that-shaped-new-york-fashion-week-ss-2014",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/KcmhfyFJ9RCQaBfYUoppxP-770-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/KcmhfyFJ9RCQaBfYUoppxP-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Tue, 24 Sep 2013 04:11:42"
+    },
+    {
+      "id": "2074eb6fc6",
+      "index": 2,
+      "cat": "fashion",
+      "title": "The grooming trends that shaped New York fashion week A/W 2013",
+      "source": "Wallpaper* Fashion",
+      "url": "https://www.wallpaper.com/fashion/the-grooming-trends-that-shaped-new-york-fashion-week-aw-2013",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/5pSHwPPQZpmViUL2RW4SNJ-720-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/5pSHwPPQZpmViUL2RW4SNJ-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Mon, 11 Mar 2013 09:59:26"
+    },
+    {
+      "id": "031315a2f6",
+      "index": 3,
+      "cat": "fashion",
+      "title": "Book: Alber Elbaz, Lanvin",
+      "source": "Wallpaper* Fashion",
+      "url": "https://www.wallpaper.com/fashion/book-alber-elbaz-lanvin",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/PnPbU5c5ZAkWgkEDLi4YnM-720-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/PnPbU5c5ZAkWgkEDLi4YnM-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Fri, 18 May 2012 14:20:31"
+    },
+    {
+      "id": "b9d6b49f2a",
+      "index": 4,
+      "cat": "fashion",
+      "title": "BAPE and Godzilla Reunite After 10 Years for a Japan-Exclusive Drop",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/bape-godzilla-minus-zero-baby-milo-japan-t-shirts-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fbape-godzilla-minus-zero-japan-2026-tees-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fbape-godzilla-minus-zero-japan-2026-01.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "BAPE and Godzilla are back together for the first time in a decade with two graphic tees. One brings back a BABY MILO illustration from the duo’s 2016 collection , while the other borrows the key art from Godzilla Minus …",
+      "published": "Mon, 21 Dec 2026 15:32:46"
+    },
+    {
+      "id": "06d0e95881",
+      "index": 5,
+      "cat": "fashion",
+      "title": "Hypebeast 2026 Gift Guide: Everyday Nike Icons and Cold-Weather Staples",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/hypebeast-2026-gift-guide-everyday-nike-icons-and-cold-weather-staples",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F06%2F05%2Fzoe-300.jpg?w=100&cbr=1&q=90&fit=max"
+      ],
+      "desc": "Holiday gifting gets much easier when the focus stays on wearable utility and lasting design. This season, Nike’s lineup hits the sweet spot between archival footwear heritage, everyday training performance and cold-weat…",
+      "published": "Mon, 21 Dec 2026 15:00:35"
+    },
+    {
+      "id": "b62ba2c2d5",
+      "index": 6,
+      "cat": "graphic",
+      "title": "A keyhole formed between two R's unlocks Rudin's heirloom jewellery",
+      "source": "Mindsparkle Mag",
+      "url": "https://mindsparklemag.com/designs/a-keyhole-formed-between-two-rs-unlocks-rudins-heirloom-jewellery",
+      "images": [
+        "https://mindsparklemag.com/storage/media/34204/rudin-jewellery-business-card-brand-identity-mindsparkle-mag-1.avif",
+        "https://mindsparklemag.com/assets/images/wa.png"
+      ],
+      "desc": "Founded in Singapore by Diyanah Rudin, RUDIN is the first Singapore-founded fine jewellery house to work exclusively with fully traceable recycled gold and lab-grown diamonds. The ambition was to build a contemporary mai…",
+      "published": "Mon, 21 Dec 2026 06:00:00"
+    },
+    {
+      "id": "4cfcccb230",
+      "index": 7,
+      "cat": "graphic",
+      "title": "Grilli Type",
+      "source": "Mindsparkle Mag",
+      "url": "https://mindsparklemag.com/website/grilli-type",
+      "images": [
+        "https://mindsparklemag.com/storage/media/33984/grilli-type-swiss-type-foundry-website-grand-opening-homepage-mindsparkle-mag-1.jpg",
+        "https://mindsparklemag.com/assets/images/wa.png"
+      ],
+      "desc": "Grilli Type , the Swiss type foundry founded in 2009 and based in Lucerne with a second office in Brooklyn, designed its new website in-house. The brief they set themselves was tricky: a portfolio that is also a shop, fu…",
+      "published": "Wed, 09 Dec 2026 06:00:00"
+    },
+    {
+      "id": "6dd7e3ca5b",
+      "index": 8,
+      "cat": "graphic",
+      "title": "A carabiner drawn from the letter F anchors Founders Future's new identity",
+      "source": "Mindsparkle Mag",
+      "url": "https://mindsparklemag.com/designs/a-carabiner-drawn-from-the-letter-f-anchors-founders-futures-new-identity",
+      "images": [
+        "https://mindsparklemag.com/assets/images/wa.png",
+        "https://mindsparklemag.com/storage/media/33890/conversions/founders-future-carabiner-symbol-concept-sketch-brand-strategy-mindsparkle-mag-1.avif"
+      ],
+      "desc": "Founders Future is an investment platform built by entrepreneurs, backing tech companies across Europe and the United States with capital and with hands-on operational help. As the firm grew, it wanted to move away from …",
+      "published": "Wed, 09 Dec 2026 06:00:00"
+    },
+    {
+      "id": "84c10bebec",
+      "index": 9,
+      "cat": "graphic",
+      "title": "Pangea Mono gives the typewriter grid two optical sizes",
+      "source": "Mindsparkle Mag",
+      "url": "https://mindsparklemag.com/designs/pangea-mono-gives-the-typewriter-grid-two-optical-sizes",
+      "images": [
+        "https://mindsparklemag.com/storage/media/33677/pangea-mono-monospaced-typeface-cover-fontwerk-type-design-mindsparkle-mag-1.jpg",
+        "https://mindsparklemag.com/assets/images/wa.png"
+      ],
+      "desc": "The history of monospaced, or non-proportional, typefaces is a history of technical constraints. The limitations of typewriters and early OCR technology have long disappeared, but the concept of monospace has not. Quite …",
+      "published": "Tue, 08 Dec 2026 06:00:00"
+    },
+    {
+      "id": "01ae61fd81",
+      "index": 10,
+      "cat": "graphic",
+      "title": "DISC™ Archive",
+      "source": "Mindsparkle Mag",
+      "url": "https://mindsparklemag.com/website/disc-archive",
+      "images": [
+        "https://mindsparklemag.com/storage/media/33915/disc-archive-interactive-webgl-3d-cd-jewel-case-website-mindsparkle-mag-1.jpg",
+        "https://mindsparklemag.com/assets/images/wa.png"
+      ],
+      "desc": "DISC™ Archive is an interactive WebGL archive of 16 fictional CD releases, inspired by Radiohead and Gorillaz and designed and built by product designer Yi Xiang . Every release sits in a scratched 3D jewel case with its…",
+      "published": "Tue, 08 Dec 2026 06:00:00"
+    },
+    {
+      "id": "234af0f84c",
+      "index": 11,
+      "cat": "architecture",
+      "title": "Watch Corstorphine & Wright's design process behind sculptural scooped office building",
+      "source": "Dezeen Architecture",
+      "url": "https://www.dezeen.com/2026/12/16/the-scoop-corstorphine-wright-trimble-sketchup/",
+      "images": [
+        "https://i.ytimg.com/vi/F9DdoQE3_74/maxresdefault.jpg"
+      ],
+      "desc": "Architecture studio Corstorphine & Wright explains how 3D-modelling software SketchUp helped them design the eye-catching gouge that curves across The Scoop office building in this video interview produced by Dezeen. Cre…",
+      "published": "Wed, 16 Dec 2026 08:00:00"
+    },
+    {
+      "id": "df976fb71a",
+      "index": 12,
+      "cat": "architecture",
+      "title": "45-degree glazed stairwell hinges two staggered volumes in akashi house by tato architects",
+      "source": "Designboom Architecture",
+      "url": "https://www.designboom.com/architecture/45-degree-glazed-stairwell-two-staggered-volumes-akashi-house-tato-architects/",
+      "images": [
+        "https://www.designboom.com/wp-content/dbsub/391083/2026-11-08/house-in-akashi-1-6af01a067ae77.jpg",
+        "https://www.designboom.com/wp-content/dbsub/391083/2026-11-08/house-in-akashi-9-6af01a067b0fe.jpg"
+      ],
+      "desc": "DIAGONALLY OFFSET VOLUMES CREATE NORTH AND SOUTH GARDENS In a dense, newly subdivided residential area on former farmland in Akashi , Tato Architects designs a house by dividing a simple gable volume with minimal opening…",
+      "published": "Mon, 21 Dec 2026 07:15:06"
+    },
+    {
+      "id": "e9c4699843",
+      "index": 13,
+      "cat": "ai_film",
+      "title": "How to Create a Depth Map Using AI | Easy Tutorial",
+      "source": "Curious Refuge",
+      "url": "https://curiousrefuge.com/blog/how-to-create-a-depth-map-using-ai",
+      "images": [
+        "http://static1.squarespace.com/static/55bd7005e4b06da83f63b8d9/56bc10857da24fcc14e3a119/6abfcf8881f2ea31b5a7e937/1791580875630/Character+Tutorial.jpg?format=1500w",
+        "https://images.squarespace-cdn.com/content/v1/55bd7005e4b06da83f63b8d9/7895df9e-b546-4ed6-9259-268ec6d0c142/208.png?format=2500w"
+      ],
+      "desc": "In this article and video tutorial, we’ll show you how to create a depth map using AI. Creating a depth map is a simple way to give AI video tools more information about the structure and movement inside your footage. A …",
+      "published": "Fri, 02 Oct 2026 19:11:55"
+    },
+    {
+      "id": "77a0dfff68",
+      "index": 14,
+      "cat": "ai_film",
+      "title": "Are AI Sound Design Tools Actually Any Good? | Tutorial",
+      "source": "Curious Refuge",
+      "url": "https://curiousrefuge.com/blog/can-ai-agents-do-sound-design",
+      "images": [
+        "http://static1.squarespace.com/static/55bd7005e4b06da83f63b8d9/56bc10857da24fcc14e3a119/6abe9d537a699c59d5973964/1790955396345/Are+These+AI+Tools+the+Future+of+Sound+Design%3F.png?format=1500w",
+        "https://images.squarespace-cdn.com/content/v1/55bd7005e4b06da83f63b8d9/5d1fcfdd-1e26-43be-913f-94d6c82a7399/Character+Tutorial.png?format=2500w"
+      ],
+      "desc": "In this article and tutorial, we'll show you how to use AI agents to add sound design to a video and see how the results compare to human sound design. AI agents are starting to make their way into video editing, from or…",
+      "published": "Thu, 01 Oct 2026 21:54:16"
+    },
+    {
+      "id": "99b7835533",
+      "index": 15,
+      "cat": "ai_film",
+      "title": "Human vs AI: Who’s Actually More Creative? | Tutorial",
+      "source": "Curious Refuge",
+      "url": "https://curiousrefuge.com/blog/human-vs-ai-who-is-more-creative",
+      "images": [
+        "http://static1.squarespace.com/static/55bd7005e4b06da83f63b8d9/56bc10857da24fcc14e3a119/6abc80e6ee790051dcb8ed7e/1790877011128/We_Put_a_Human_Against_AI._Heres_Who_Won..webp?format=1500w",
+        "https://images.squarespace-cdn.com/content/v1/55bd7005e4b06da83f63b8d9/7b163824-d33c-433a-a9d8-ac420d99f6f8/Screenshot+2026-09-30+at+1.11.28%E2%80%AFPM.png?format=2500w"
+      ],
+      "desc": "In this article and tutorial, we’ll we'll test two different approaches to AI agents and see how they stack up against human creative AI work. AI agents are showing up inside just about every creative platform right now.…",
+      "published": "Wed, 30 Sep 2026 21:58:15"
+    },
+    {
+      "id": "57a5d7e25f",
+      "index": 16,
+      "cat": "ai_film",
+      "title": "Here’s the Best AI Workflow for a 2D + Live Action Film",
+      "source": "Curious Refuge",
+      "url": "https://curiousrefuge.com/blog/the-best-ai-workflow-for-a-2d-live-action-film",
+      "images": [
+        "http://static1.squarespace.com/static/55bd7005e4b06da83f63b8d9/56bc10857da24fcc14e3a119/6abb5bc59c442c37358d7ab4/1790717667173/Here%E2%80%99s+the+Best+AI+Workflow+for+a+2D+%2B+Live+Action+Film.jpg?format=1500w",
+        "https://images.squarespace-cdn.com/content/v1/55bd7005e4b06da83f63b8d9/dec38574-7a1e-427d-ba84-2218c179c3ab/Here%E2%80%99s+the+Best+AI+Workflow+for+a+2D+%2B+Live+Action+Film.jpg?format=2500w"
+      ],
+      "desc": "In this article and tutorial, we’ll show you how to combine 2D animated characters, props, and effects with live-action footage using AI. From Mary Poppins to Who Framed Roger Rabbit and Space Jam , combining 2D animatio…",
+      "published": "Tue, 29 Sep 2026 21:34:26"
+    },
+    {
+      "id": "c5700e4b87",
+      "index": 17,
+      "cat": "ai_film",
+      "title": "5 Ways to Use Astra for AI Filmmaking | Tutorial",
+      "source": "Curious Refuge",
+      "url": "https://curiousrefuge.com/blog/5-ways-to-use-astra-for-ai-filmmaking",
+      "images": [
+        "http://static1.squarespace.com/static/55bd7005e4b06da83f63b8d9/56bc10857da24fcc14e3a119/6ab9927ceb618a047157efe7/1790663622198/222.png?format=1500w",
+        "https://images.squarespace-cdn.com/content/v1/55bd7005e4b06da83f63b8d9/719bf52d-fa39-48e0-8a18-701ca8531c18/Screenshot+2026-09-27+at+5.12.58%E2%80%AFPM.png?format=2500w"
+      ],
+      "desc": "In this article and tutorial, we’ll share 5 ways to use Astra for AI filmmaking. AI agents are starting to do a lot more than answer questions. They can actually take over your computer, open creative software, and perfo…",
+      "published": "Tue, 29 Sep 2026 01:21:09"
+    }
+  ]
+}
