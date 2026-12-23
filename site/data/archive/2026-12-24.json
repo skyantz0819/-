@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-24",
+  "updatedAt": "2026.12.24 00:06 CST",
+  "categories": [
+    {
+      "id": "fashion",
+      "name": "時尚設計",
+      "en": "Fashion Design",
+      "subtitle": "伸展台輪廓、材質實驗與服裝結構"
+    },
+    {
+      "id": "photography",
+      "name": "攝影",
+      "en": "Photography",
+      "subtitle": "光影敘事、當代肖像與底片質感"
+    },
+    {
+      "id": "graphic",
+      "name": "平面設計",
+      "en": "Graphic Design",
+      "subtitle": "純視覺品牌識別、包裝與排版作品（排除新聞、評論與研究）"
+    },
+    {
+      "id": "architecture",
+      "name": "建築設計",
+      "en": "Architecture",
+      "subtitle": "公共地標、量體雕塑與構造肌理"
+    },
+    {
+      "id": "interior",
+      "name": "室內設計",
+      "en": "Interior Design",
+      "subtitle": "空間動線、自然光與異材質對話"
+    },
+    {
+      "id": "mv",
+      "name": "MV 與短片創作",
+      "en": "Music Video & Film",
+      "subtitle": "鏡位調度、舞台光束與視覺節奏"
+    },
+    {
+      "id": "ai_film",
+      "name": "AI 影片",
+      "en": "AI Cinema",
+      "subtitle": "生成式短片敘事、超現實美術與光影氛圍"
+    },
+    {
+      "id": "installation",
+      "name": "裝置藝術",
+      "en": "Installation Art",
+      "subtitle": "空間介入、感官環境與公共雕塑"
+    }
+  ],
+  "items": [
+    {
+      "id": "6a11d46066",
+      "index": 1,
+      "cat": "fashion",
+      "title": "New Arrivals From HBX: Rick Owens",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-rick-owens-7",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fshort-level-ls-t-1-black-product-1-25ed0733_1798038422.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fshort-level-ls-t-1-black-product-1-25ed0733_1798038423.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Brand Information: California-born, Paris-based designer Rick Owens founded his namesake line in 1994. Owens reinterpreted luxury wear by infusing a dark elegance into his designs. A year after his first Vogue-sponsored …",
+      "published": "Wed, 23 Dec 2026 15:08:38"
+    },
+    {
+      "id": "ebc0d127c0",
+      "index": 2,
+      "cat": "fashion",
+      "title": "Inside the Making of Versace’s FW26 Swiss Made Watches",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/new-inside-the-making-of-versaces-fw26-swiss-made-watches",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2FScreenshot-2026-12-22-at-10.21.31-AM.png?cbr=1&q=90&format=png&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/hypebeast.com%2Fimage%2F2026%2F12%2F22%2Fversace-tolomeo-chrono-side.jpg?w=1144"
+      ],
+      "desc": "Inside the Making of Versace’s FW26 Swiss Made Watches From Milan to the Swiss workbench, a closer look at how the V-Square Petite, Tolomeo Chrono and V-Arcadis come together. Versace has never been known for restraint. …",
+      "published": "Wed, 23 Dec 2026 14:38:32"
+    },
+    {
+      "id": "17c2336e8f",
+      "index": 3,
+      "cat": "fashion",
+      "title": "8 Drops You Don't Want to Miss This Week",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/best-drops-december-week-4-palace-oakley-kith-sacai",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fbest-drops-december-week-4-palace-oakley-kith-sacai-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fbest-drops-december-week-4-palace-oakley-kith-sacai-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "With another week upon us, we have yet another installment of our product drops series. This week’s lineup kicks off with Palace Skateboards closing out its Holiday 2026 season with a mountain-ready Oakley capsule. sacai…",
+      "published": "Wed, 23 Dec 2026 13:30:07"
+    },
+    {
+      "id": "4e52a989f6",
+      "index": 4,
+      "cat": "fashion",
+      "title": "ALPHA DRIVE ONE Suits Up in Bold Camo for AAPE’s Festive Winter Campaign",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/alpha-drive-one-suits-up-in-bold-camo-for-aapes-festive-winter-campaign",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Faape-x-ald1-festive-collection-collab-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Faape-x-ald1-festive-collection-collab-release-info-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "AAPE BY A BATHING APE® is closing out the year with a high-energy K-pop crossover, tapping rising seven-member group ALPHA DRIVE ONE to front its latest festive campaign. The partnership arrives at a landmark moment for …",
+      "published": "Wed, 23 Dec 2026 11:37:30"
+    },
+    {
+      "id": "dfee07ed5d",
+      "index": 5,
+      "cat": "fashion",
+      "title": "UNIQLO Celebrates 40 Years of 'Final Fantasy' With Five Graphic Tees",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/uniqlo-ut-final-fantasy-40th-anniversary-collection-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F19%2Funiqlo-ut-final-fantasy-40th-anniversary-tees-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F19%2Funiqlo-ut-final-fantasy-40th-anniversary-tees-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary UNIQLO UT is marking 40 years of Final Fantasy with five T-shirtsThe collection pairs characters from all 16 mainline games with artwork from Final Fantasy VII and XIVThe tees are due in Japan in early March 2027…",
+      "published": "Wed, 23 Dec 2026 11:05:30"
+    },
+    {
+      "id": "3e61e17a0d",
+      "index": 6,
+      "cat": "graphic",
+      "title": "Tree.Arecibo.Studio",
+      "source": "Mindsparkle Mag",
+      "url": "https://mindsparklemag.com/website/treearecibostudio",
+      "images": [
+        "https://mindsparklemag.com/storage/media/34246/tree-arecibo-studio-typographic-christmas-tree-generator-website-design-mindsparkle-mag-1.jpg",
+        "https://mindsparklemag.com/assets/images/wa.png"
+      ],
+      "desc": "Tree.Arecibo.Studio is a typographic Christmas tree generator. Visitors type a word, a name or a message, and the letters become a three-dimensional tree that turns slowly on a black page. Arecibo Studio , the one-man st…",
+      "published": "Wed, 23 Dec 2026 06:00:00"
+    },
+    {
+      "id": "3fa500a4cf",
+      "index": 7,
+      "cat": "graphic",
+      "title": "Layers of living: the shifting identity behind home brand Omodo",
+      "source": "Mindsparkle Mag",
+      "url": "https://mindsparklemag.com/designs/layers-of-living-the-shifting-identity-behind-home-brand-omodo",
+      "images": [
+        "https://mindsparklemag.com/assets/images/wa.png",
+        "https://mindsparklemag.com/storage/media/34172/conversions/omodo-home-design-brand-identity-flags-mindsparkle-mag-1.avif"
+      ],
+      "desc": "Omodo is a contemporary home design brand with a presence in the Dominican Republic and Spain, bringing furniture, decor and smart technology into one offering. Its challenge was to connect comfort with innovation withou…",
+      "published": "Wed, 23 Dec 2026 06:00:00"
+    },
+    {
+      "id": "f3e70eda0e",
+      "index": 8,
+      "cat": "ai_film",
+      "title": "\"Cold and muted\" Zelda trailer leaves fans divided",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/cold-and-muted-zelda-trailer-leaves-fans-divided",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/y8jcpkNUXnRsxFvdtiW7VY-2000-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/y8jcpkNUXnRsxFvdtiW7VY-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Wed, 23 Dec 2026 14:35:32"
+    },
+    {
+      "id": "ce6cfb6828",
+      "index": 9,
+      "cat": "ai_film",
+      "title": "What 2026 got wrong (and what it got right), according to creatives",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/features/what-2026-got-wrong-and-what-it-got-right-according-to-creatives",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/GEV4XFYYJscaS2GUy7XKX-2560-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/GEV4XFYYJscaS2GUy7XKX-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Wed, 23 Dec 2026 13:57:20"
+    },
+    {
+      "id": "841293921e",
+      "index": 10,
+      "cat": "ai_film",
+      "title": "Not done the Christmas shopping yet? We've got you covered with these gift cards and vouchers that are ready NOW!",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/deals/not-done-the-christmas-shopping-yet-weve-got-you-covered-with-these-gift-cards-and-vouchers-that-are-ready-now",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/8XALFewfKFzEc9VNUd68oi-1378-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/8XALFewfKFzEc9VNUd68oi-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Wed, 23 Dec 2026 12:00:00"
+    },
+    {
+      "id": "5d1229ee66",
+      "index": 11,
+      "cat": "ai_film",
+      "title": "2027's creative tech trends won’t just be about AI",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/thankfully-2027s-creative-tech-trends-wont-just-be-about-ai",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/4XDph9dJfZ2gh8Z3Y8NjAn-2560-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/4XDph9dJfZ2gh8Z3Y8NjAn-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Wed, 23 Dec 2026 11:00:00"
+    },
+    {
+      "id": "7c1d5227e9",
+      "index": 12,
+      "cat": "ai_film",
+      "title": "How to make origami stars (just in time for Christmas!)",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/how-to/how-to-make-origami-stars",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/AoiwJSSKJcVqmrt2c8VCbN-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/AoiwJSSKJcVqmrt2c8VCbN-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Wed, 23 Dec 2026 10:00:00"
+    },
+    {
+      "id": "98c2900883",
+      "index": 13,
+      "cat": "installation",
+      "title": "ulf mejergren architects stacks wrapped christmas presents into tapering winter shelter",
+      "source": "Designboom Art",
+      "url": "https://www.designboom.com/art/ulf-mejergren-architects-uma-wrapped-christmas-presents-tapering-winter-shelter/",
+      "images": [
+        "https://www.designboom.com/wp-content/dbsub/390089/2026-12-10/christmas-gift-hut-1-6b1a851daa35c.jpg",
+        "https://www.designboom.com/wp-content/dbsub/390089/2026-12-10/christmas-gift-hut-2-6b1a851daa3da.jpg"
+      ],
+      "desc": "UMA repurposes WRAPPED PACKAGES AS UNIFORM BUILDING BLOCKS In Christmas Gift Hut, Ulf Mejergren Architects (UMA) repurposes wrapped holiday presents as modular building blocks for a temporary winter shelter in Sweden . C…",
+      "published": "Wed, 23 Dec 2026 07:25:40"
+    }
+  ]
+}
