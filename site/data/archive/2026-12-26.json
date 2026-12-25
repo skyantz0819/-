@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-26",
+  "updatedAt": "2026.12.26 00:05 CST",
+  "categories": [
+    {
+      "id": "fashion",
+      "name": "時尚設計",
+      "en": "Fashion Design",
+      "subtitle": "伸展台輪廓、材質實驗與服裝結構"
+    },
+    {
+      "id": "photography",
+      "name": "攝影",
+      "en": "Photography",
+      "subtitle": "光影敘事、當代肖像與底片質感"
+    },
+    {
+      "id": "graphic",
+      "name": "平面設計",
+      "en": "Graphic Design",
+      "subtitle": "純視覺品牌識別、包裝與排版作品（排除新聞、評論與研究）"
+    },
+    {
+      "id": "architecture",
+      "name": "建築設計",
+      "en": "Architecture",
+      "subtitle": "公共地標、量體雕塑與構造肌理"
+    },
+    {
+      "id": "interior",
+      "name": "室內設計",
+      "en": "Interior Design",
+      "subtitle": "空間動線、自然光與異材質對話"
+    },
+    {
+      "id": "mv",
+      "name": "MV 與短片創作",
+      "en": "Music Video & Film",
+      "subtitle": "鏡位調度、舞台光束與視覺節奏"
+    },
+    {
+      "id": "ai_film",
+      "name": "AI 影片",
+      "en": "AI Cinema",
+      "subtitle": "生成式短片敘事、超現實美術與光影氛圍"
+    },
+    {
+      "id": "installation",
+      "name": "裝置藝術",
+      "en": "Installation Art",
+      "subtitle": "空間介入、感官環境與公共雕塑"
+    }
+  ],
+  "items": [
+    {
+      "id": "07ac114bd6",
+      "index": 1,
+      "cat": "fashion",
+      "title": "New Arrivals From HBX: Maison Margiela",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-maison-margiela-2",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fpatch-jersey-shorts-2-shale-rock-product-1-2344c6db_1798212122.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fpatch-jersey-shorts-2-shale-rock-product-1-2344c6db_1798212123.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Brand Information: Maison Margiela is a Paris-based fashion house founded in 1988 by Martin Margiela. The brand is best known for its progressive aesthetic and unique approach to deconstructing, reinventing, and redefini…",
+      "published": "Fri, 25 Dec 2026 15:22:49"
+    },
+    {
+      "id": "7fe9008401",
+      "index": 2,
+      "cat": "fashion",
+      "title": "Hiroshi Fujiwara’s fragment and Pokémon Center Tease “Pokémon Yarn Shop”",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/hiroshi-fujiwara-fragment-pokemon-center-yarn-shop-japan-release-date",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Ffragment-pokemon-yarn-shop-knit-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Ffragment-pokemon-yarn-shop-knit-00.jpg?w=800&cbr=1&q=90&fit=max"
+      ],
+      "desc": "Summary Hiroshi Fujiwara’s fragment and Pokémon Center will release yarn-themed merchandise in Japan on January 16, 2027.The first Pokémon Yarn Shop film shows yellow yarn on the needles, but keeps the finished pieces un…",
+      "published": "Fri, 25 Dec 2026 11:18:06"
+    },
+    {
+      "id": "298485de53",
+      "index": 3,
+      "cat": "fashion",
+      "title": "WTAPS Puts Eric Haze’s Handstyle Across a Black Varsity Jacket",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/wtaps-eric-haze-varsity-jacket-re-haze-january-2027-release",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Fwtaps-eric-haze-re-haze-varsity-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Fwtaps-eric-haze-re-haze-varsity-01.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary WTAPS is releasing a varsity jacket, T-shirt and sweatshirt featuring graphics Eric Haze drew for his 2024 RE.HAZE exhibition.The collection launches online at noon JST on January 2, 2027, with the Aoyama store f…",
+      "published": "Fri, 25 Dec 2026 10:39:09"
+    },
+    {
+      "id": "8d98043ed1",
+      "index": 4,
+      "cat": "fashion",
+      "title": "Sofia Coppola Takes Her Important Flowers Planner to UNIQLO UT",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/sofia-coppola-uniqlo-ut-important-flowers-t-shirts-japan-release",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Fsofia-coppola-uniqlo-ut-important-flowers-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F25%2Fsofia-coppola-uniqlo-ut-important-flowers-01.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary UNIQLO has previewed four graphic tees with Important Flowers, Sofia Coppola’s publishing imprint.The women’s UT collection is due in Japan in March 2027. One of the prints in Sofia Coppola ’s new UNIQLO UT colle…",
+      "published": "Fri, 25 Dec 2026 10:38:09"
+    },
+    {
+      "id": "6eaac617ed",
+      "index": 5,
+      "cat": "fashion",
+      "title": "Kith and Columbia Sportswear Celebrate 40 Years of the Bugaboo Jacket",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/kith-columbia-sportswear-celebrate-40-years-bugaboo-jacket-collaboration-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fkith-columbia-sportswear-celebrate-40-years-bugaboo-jacket-collaboration-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fkith-columbia-sportswear-celebrate-40-years-bugaboo-jacket-collaboration-release-info-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary Kith and Columbia Sportswear are celebrating the 40th anniversary of the 1986 Bugaboo Jacket with four decade-dedicated reiterations and a new 2026 edition designed by KithThe lineup expands into Omni-Tech access…",
+      "published": "Fri, 25 Dec 2026 03:09:46"
+    },
+    {
+      "id": "2893611cfe",
+      "index": 6,
+      "cat": "ai_film",
+      "title": "Prop designer reveals how Home Alone could have achieved one of its most iconic scenes",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/prop-designer-reveals-how-home-alone-could-have-achieved-one-of-its-most-iconic-scenes",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/8wGLpFsWkQ3GpwmBLWdPre-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/8wGLpFsWkQ3GpwmBLWdPre-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Fri, 25 Dec 2026 14:00:00"
+    },
+    {
+      "id": "cc376e99dc",
+      "index": 7,
+      "cat": "ai_film",
+      "title": "5 tips to instantly improve your drawing skills",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/inspiration/5-tips-to-instantly-improve-your-drawing-skills",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/2hHaP3fUGEKhVRHYDqVGaf-2240-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/2hHaP3fUGEKhVRHYDqVGaf-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Fri, 25 Dec 2026 10:00:00"
+    },
+    {
+      "id": "25eafe32cb",
+      "index": 8,
+      "cat": "ai_film",
+      "title": "How Sainsbury's sleighed Christmas advertising with its stunning flying van stunt",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/how-sainsburys-sleighed-christmas-advertising-with-its-stunning-flying-van-stunt",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/FXTjZdNu6MsRp3iiJtdgpY-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/FXTjZdNu6MsRp3iiJtdgpY-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Fri, 25 Dec 2026 10:00:00"
+    },
+    {
+      "id": "8f4f645c8a",
+      "index": 9,
+      "cat": "ai_film",
+      "title": "The Brother Bellissimo CT1 is compact, quick, quiet and beginner-friendly – as long as you’re happy to work from your phone or tablet",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/reviews/the-brother-bellissimo-ct1-is-compact-quick-quiet-and-beginner-friendly-as-long-as-youre-happy-to-work-from-your-phone-or-tablet",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/uoypCnJsLHLbzqWn8noxYP-2560-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/uoypCnJsLHLbzqWn8noxYP-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Fri, 25 Dec 2026 06:00:00"
+    },
+    {
+      "id": "e6f70bd6cd",
+      "index": 10,
+      "cat": "ai_film",
+      "title": "What Santa Claus can teach brands about staying true without standing still",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/features/what-santa-claus-can-teach-brands-about-staying-true-without-standing-still",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/LZF6SEWnFdZXdDopfRoK26-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/LZF6SEWnFdZXdDopfRoK26-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Thu, 24 Dec 2026 17:00:00"
+    }
+  ]
+}
