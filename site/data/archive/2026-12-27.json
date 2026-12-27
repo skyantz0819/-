@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-27",
+  "updatedAt": "2026.12.27 23:47 CST",
+  "categories": [
+    {
+      "id": "fashion",
+      "name": "時尚設計",
+      "en": "Fashion Design",
+      "subtitle": "伸展台輪廓、材質實驗與服裝結構"
+    },
+    {
+      "id": "photography",
+      "name": "攝影",
+      "en": "Photography",
+      "subtitle": "光影敘事、當代肖像與底片質感"
+    },
+    {
+      "id": "graphic",
+      "name": "平面設計",
+      "en": "Graphic Design",
+      "subtitle": "純視覺品牌識別、包裝與排版作品（排除新聞、評論與研究）"
+    },
+    {
+      "id": "architecture",
+      "name": "建築設計",
+      "en": "Architecture",
+      "subtitle": "公共地標、量體雕塑與構造肌理"
+    },
+    {
+      "id": "interior",
+      "name": "室內設計",
+      "en": "Interior Design",
+      "subtitle": "空間動線、自然光與異材質對話"
+    },
+    {
+      "id": "mv",
+      "name": "MV 與短片創作",
+      "en": "Music Video & Film",
+      "subtitle": "鏡位調度、舞台光束與視覺節奏"
+    },
+    {
+      "id": "ai_film",
+      "name": "AI 影片",
+      "en": "AI Cinema",
+      "subtitle": "生成式短片敘事、超現實美術與光影氛圍"
+    },
+    {
+      "id": "installation",
+      "name": "裝置藝術",
+      "en": "Installation Art",
+      "subtitle": "空間介入、感官環境與公共雕塑"
+    }
+  ],
+  "items": [
+    {
+      "id": "5e6a17adfa",
+      "index": 1,
+      "cat": "fashion",
+      "title": "NEIGHBORHOOD and NANGA Take Spiderweb Quilting From a Puffer to SUBU Slippers",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/neighborhood-nanga-subu-spiderweb-down-jacket-sw-vamp-release-date",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F27%2Fneighborhood-nanga-web-release-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F27%2Fneighborhood-nanga-subu-web-2027-lookbook-01.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary NEIGHBORHOOD and NANGA will release five pieces on January 2 in JapanThe Down SW Jacket features spiderweb stitching across its CORDURA nylon shellSUBU joins the pair for the fleece-lined SW Vamp, priced at ¥15,4…",
+      "published": "Sun, 27 Dec 2026 10:24:47"
+    },
+    {
+      "id": "d5bd7f3de6",
+      "index": 2,
+      "cat": "fashion",
+      "title": "GDC and Tailor Toyo’s Reversible Sukajan Swaps a Polar Bear for a Tiger",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/gdc-tailor-toyo-polar-bear-tiger-souvenir-jacket-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F26%2Fgdc-tailor-toyo-sukajan-polar-bear-tiger-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fjp.hypebeast.com%2Ffiles%2F2026%2F12%2F25%2Fgdc-tailor-toyo-polar-bear-tiger-souvenir-jacket-release-info-01.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary GDC and Tailor Toyo revisit a 1950s souvenir jacket made for US military bases in AlaskaThe reversible jacket pairs black velveteen with glossy acetateGDC will release it online on January 2 for ¥148,500 JPY A po…",
+      "published": "Sun, 27 Dec 2026 10:20:21"
+    },
+    {
+      "id": "209ecfc123",
+      "index": 3,
+      "cat": "fashion",
+      "title": "Eiichiro Oda Sends the Straw Hats to Kumamoto for New 'ONE PIECE' x UNIQLO T-Shirts",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/one-piece-uniqlo-collaboration-collection-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fone-piece-uniqlo-collaboration-collection-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fone-piece-uniqlo-collaboration-collection-release-info-1.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary UNIQLO and the 'ONE PIECE' Kumamoto Recovery Project are releasing two T-shirt designs through the UTme! custom serviceBoth feature a new Eiichiro Oda illustration that imagines the Straw Hat crew on an adventure…",
+      "published": "Sun, 27 Dec 2026 04:30:34"
+    },
+    {
+      "id": "9ab6231645",
+      "index": 4,
+      "cat": "fashion",
+      "title": "New Arrivals From HBX: Human Made",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-13",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fgraphic-t-shirt-black-85-product-1-d0e9e8d6_1798297142.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fgraphic-t-shirt-black-85-product-1-d0e9e8d6_1798297143.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Brand Information: In 2010, Japanese DJ and fashion designer NIGO® launched “HUMAN MADE” in partnership with Pharrell Williams. A lifestyle brand based on the concept of “The Future is in the Past,” HUMAN MADE products c…",
+      "published": "Sat, 26 Dec 2026 15:01:49"
+    },
+    {
+      "id": "1e52d419a9",
+      "index": 5,
+      "cat": "architecture",
+      "title": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+      "source": "Designboom Architecture",
+      "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
+      "images": [
+        "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-11-6afb2397d1758.jpg",
+        "https://www.designboom.com/wp-content/dbsub/464968/2026-11-16/layers-of-ceramic-tiles-reinterpret-the-textures-and-overlapping-forms-of-samurai-attire-at-yokozuna-izakaya-1-6afb2397d13c6.jpg"
+      ],
+      "desc": "Ceramic tiles clad bar counter at Yokozuna Izakaya Designed by Faust Arquitetos, Yokozuna Izakaya in Curitiba, Brazil , reinterprets the traditional Japanese izakaya as an informal urban gathering space organized around …",
+      "published": "Sun, 27 Dec 2026 07:15:02"
+    },
+    {
+      "id": "91d801313b",
+      "index": 6,
+      "cat": "ai_film",
+      "title": "2026 was the year AI finally became a PR disaster for brands",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/iSgoZHTXNgCHYc35SdKi2X-800-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/iSgoZHTXNgCHYc35SdKi2X-1200-80.jpg"
+      ],
+      "desc": "<p>Daniel John is Design Editor at Creative Bloq. He reports on the worlds of design, branding and lifestyle tech, and has covered several industry events including Milan Design Week, OFFF Barcelona and Adobe Max in Los …",
+      "published": "Sun, 27 Dec 2026 13:47:11"
+    },
+    {
+      "id": "63b2ac57af",
+      "index": 7,
+      "cat": "ai_film",
+      "title": "Got a new laptop? These post-Christmas deals on accessories will help you get the most from it",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/deals/got-a-new-laptop-these-post-christmas-deals-on-accessories-will-help-you-get-the-most-from-it",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/JZbhMckqmWb7LipDmV5L8i-2000-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/JZbhMckqmWb7LipDmV5L8i-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Sun, 27 Dec 2026 09:38:13"
+    },
+    {
+      "id": "1c26937a84",
+      "index": 8,
+      "cat": "ai_film",
+      "title": "Elon Musk is fighting over the Twitter logo again",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/elon-musk-is-fighting-over-the-twitter-logo-again",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/7W8VsvkoqChPdCUfVKFaYb-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/7W8VsvkoqChPdCUfVKFaYb-1200-80.jpg"
+      ],
+      "desc": "<p>Daniel John is Design Editor at Creative Bloq. He reports on the worlds of design, branding and lifestyle tech, and has covered several industry events including Milan Design Week, OFFF Barcelona and Adobe Max in Los …",
+      "published": "Sun, 27 Dec 2026 08:00:00"
+    },
+    {
+      "id": "f8a6c7e093",
+      "index": 9,
+      "cat": "ai_film",
+      "title": "Got an iPad for Christmas? Make it complete with 38% off essential accessories",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/deals/got-an-ipad-for-christmas-make-it-complete-with-38-percent-off-essential-accessories",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/82sR6hzgp6CLruNHsNQCYV-2560-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/82sR6hzgp6CLruNHsNQCYV-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Sat, 26 Dec 2026 17:00:00"
+    },
+    {
+      "id": "39aea89251",
+      "index": 10,
+      "cat": "ai_film",
+      "title": "7 times human creativity beat AI in 2026",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/7-times-human-creativity-beat-ai-in-2026",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/tVhnhgSmCEk7tGUg9EE5tS-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/tVhnhgSmCEk7tGUg9EE5tS-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Sat, 26 Dec 2026 16:26:23"
+    }
+  ]
+}
