@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-29",
+  "updatedAt": "2026.12.29 03:36 CST",
+  "categories": [
+    {
+      "id": "fashion",
+      "name": "時尚設計",
+      "en": "Fashion Design",
+      "subtitle": "伸展台輪廓、材質實驗與服裝結構"
+    },
+    {
+      "id": "photography",
+      "name": "攝影",
+      "en": "Photography",
+      "subtitle": "光影敘事、當代肖像與底片質感"
+    },
+    {
+      "id": "graphic",
+      "name": "平面設計",
+      "en": "Graphic Design",
+      "subtitle": "純視覺品牌識別、包裝與排版作品（排除新聞、評論與研究）"
+    },
+    {
+      "id": "architecture",
+      "name": "建築設計",
+      "en": "Architecture",
+      "subtitle": "公共地標、量體雕塑與構造肌理"
+    },
+    {
+      "id": "interior",
+      "name": "室內設計",
+      "en": "Interior Design",
+      "subtitle": "空間動線、自然光與異材質對話"
+    },
+    {
+      "id": "mv",
+      "name": "MV 與短片創作",
+      "en": "Music Video & Film",
+      "subtitle": "鏡位調度、舞台光束與視覺節奏"
+    },
+    {
+      "id": "ai_film",
+      "name": "AI 影片",
+      "en": "AI Cinema",
+      "subtitle": "生成式短片敘事、超現實美術與光影氛圍"
+    },
+    {
+      "id": "installation",
+      "name": "裝置藝術",
+      "en": "Installation Art",
+      "subtitle": "空間介入、感官環境與公共雕塑"
+    }
+  ],
+  "items": [
+    {
+      "id": "364f6dd84a",
+      "index": 1,
+      "cat": "fashion",
+      "title": "NEEDLES and BEAMS Rework the Tracksuit in orSlow Selvedge Denim",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/needles-orslow-beams-japan-denim-track-jacket-pant-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fneedles-orslow-beams-denim-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fneedles-orslow-beams-denim-01.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary NEEDLES and BEAMS swap the usual tricot for 10 oz. selvedge denim from orSlowBoth washes arrive January 2 at BEAMS JAPAN stores in Shinjuku, Shibuya and Kyoto The purple stripes give it away. NEEDLES and BEAMS ha…",
+      "published": "Mon, 28 Dec 2026 12:51:49"
+    },
+    {
+      "id": "9c30971653",
+      "index": 2,
+      "cat": "fashion",
+      "title": "TOGA and Tabio Step Into 2027 With Studded Statements and Western Knits",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/toga-x-tabio-socks-vol-7-collab-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Ftoga-x-tabio-socks-vol7-collab-release-info-000tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Ftoga-x-tabio-socks-vol7-collab-release-info-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary TOGA and Tabio reunite for their seventh collaborative sock capsule.The lineup features three unisex styles and a women's-exclusive studded pair.Priced at approx. $15-$53 USD, it drops January 1 via TOGA and late…",
+      "published": "Mon, 28 Dec 2026 09:30:52"
+    },
+    {
+      "id": "f3836c5760",
+      "index": 3,
+      "cat": "fashion",
+      "title": "Pelle Pelle Drops the Ultimate Leather Trophy for New York’s 2026 NBA Title",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/pelle-pelle-finals-champs-jacket-knicks-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fpelle-pelle-finals-champs-jacket-knicks-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fpelle-pelle-finals-champs-jacket-knicks-release-info-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary Pelle Pelle honors the Knicks' 2026 NBA title with a leather jacket.Rhinestone trophy art, a pieced NYC skyline, and sleeve tributes headline four colorways.Sizes XS–4XL are available online for $2,500 USD. New Y…",
+      "published": "Mon, 28 Dec 2026 08:48:54"
+    },
+    {
+      "id": "fb95259ed8",
+      "index": 4,
+      "cat": "fashion",
+      "title": "Viktor&Rolf Bring 30 Years of Surrealist Haute Couture to Paris",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/the-world-of-viktor-and-rolf-30-years-of-haute-couture-paris-exhibition-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fthe-world-of-viktorrolf-30-years-of-haute-couture-paris-exhibition-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fthe-world-of-viktorrolf-30-years-of-haute-couture-paris-exhibition-info-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary The Musée des Arts Décoratifs in Paris presents a major retrospective celebrating over 30 years of Viktor&Rolf.Curated by Thierry-Maxime Loriot, the exhibition gathers couture silhouettes, miniature dolls, sketch…",
+      "published": "Mon, 28 Dec 2026 06:00:00"
+    },
+    {
+      "id": "a28db022f0",
+      "index": 5,
+      "cat": "fashion",
+      "title": "BEAMS F and Hunting World Debut New All-Black Bespoke Bags",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/beams-f-hunting-world-exclusive-black-bag-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fbeams-f-hunting-worldexclusive-black-bag-release-info-ft.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fjp.hypebeast.com%2Ffiles%2F2026%2F12%2F28%2Fbeams-f-hunting-worldexclusive-black-bag-release-info-01.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "BEAMS F , which opened in 1978 as a men's dress flagship store, has released the new bespoke \"All Black Edition\" bags in collaboration with Hunting World, a heritage brand founded in New York in 1965 that has garnered im…",
+      "published": "Mon, 28 Dec 2026 03:48:21"
+    },
+    {
+      "id": "9c890e425a",
+      "index": 6,
+      "cat": "ai_film",
+      "title": "The ideal budget 3D printer for beginners has $70 off in the Elegoo New Year sale",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/deals/the-ideal-budget-3d-printer-for-beginners-has-usd70-off-in-the-elegoo-new-year-sale",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/ArdtXeWRRK3a2gT8tgbVzK-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/ArdtXeWRRK3a2gT8tgbVzK-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Mon, 28 Dec 2026 16:22:30"
+    },
+    {
+      "id": "c59dc6dc7e",
+      "index": 7,
+      "cat": "ai_film",
+      "title": "The best logo of 2026 shows the enduring power of minimalist design",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/the-best-logo-of-2026-shows-the-enduring-power-of-minimalist-design",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/wkkjVtp5DGoon3CYNC3mFW-2000-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/wkkjVtp5DGoon3CYNC3mFW-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Mon, 28 Dec 2026 15:28:33"
+    },
+    {
+      "id": "7eaf147e1a",
+      "index": 8,
+      "cat": "ai_film",
+      "title": "The big CG and animation trends that will shape 2027, according to Autodesk",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/features/the-big-cg-and-animation-trends-that-will-shape-2027-according-to-autodesk",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/PqwbXNuZ9ip98DokHvCnnh-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/PqwbXNuZ9ip98DokHvCnnh-1200-80.jpg"
+      ],
+      "desc": "<p>Ian Dean is Editor, Digital Arts & 3D at Creative Bloq, and the former editor of many leading magazines. These titles included ImagineFX, 3D World and leading video game title Official PlayStation Magazine. In his ear…",
+      "published": "Mon, 28 Dec 2026 10:00:00"
+    },
+    {
+      "id": "5c569705e2",
+      "index": 9,
+      "cat": "ai_film",
+      "title": "Got a new drawing tablet? These 9 accessories will make it even better to use",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/deals/got-a-new-drawing-tablet-these-9-accessories-will-make-it-even-better-to-use",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/9vMWKTUUBVNyuwsp8RjvCW-1500-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/9vMWKTUUBVNyuwsp8RjvCW-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Mon, 28 Dec 2026 08:39:40"
+    },
+    {
+      "id": "91cd1bc45f",
+      "index": 10,
+      "cat": "ai_film",
+      "title": "The best animated films of 2026, from Pixar's Hoppers to Laika's Wildwood",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/the-best-animated-films-of-2026-from-pixars-hoppers-to-laikas-wildwood",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/Y4pcDJw4mVDkKCjrSt2baN-2000-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/Y4pcDJw4mVDkKCjrSt2baN-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Sun, 27 Dec 2026 17:22:27"
+    }
+  ]
+}
