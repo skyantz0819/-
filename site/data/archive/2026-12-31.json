@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-31",
+  "updatedAt": "2026.12.31 01:47 CST",
+  "categories": [
+    {
+      "id": "fashion",
+      "name": "時尚設計",
+      "en": "Fashion Design",
+      "subtitle": "伸展台輪廓、材質實驗與服裝結構"
+    },
+    {
+      "id": "photography",
+      "name": "攝影",
+      "en": "Photography",
+      "subtitle": "光影敘事、當代肖像與底片質感"
+    },
+    {
+      "id": "graphic",
+      "name": "平面設計",
+      "en": "Graphic Design",
+      "subtitle": "純視覺品牌識別、包裝與排版作品（排除新聞、評論與研究）"
+    },
+    {
+      "id": "architecture",
+      "name": "建築設計",
+      "en": "Architecture",
+      "subtitle": "公共地標、量體雕塑與構造肌理"
+    },
+    {
+      "id": "interior",
+      "name": "室內設計",
+      "en": "Interior Design",
+      "subtitle": "空間動線、自然光與異材質對話"
+    },
+    {
+      "id": "mv",
+      "name": "MV 與短片創作",
+      "en": "Music Video & Film",
+      "subtitle": "鏡位調度、舞台光束與視覺節奏"
+    },
+    {
+      "id": "ai_film",
+      "name": "AI 影片",
+      "en": "AI Cinema",
+      "subtitle": "生成式短片敘事、超現實美術與光影氛圍"
+    },
+    {
+      "id": "installation",
+      "name": "裝置藝術",
+      "en": "Installation Art",
+      "subtitle": "空間介入、感官環境與公共雕塑"
+    }
+  ],
+  "items": [
+    {
+      "id": "4473f7401b",
+      "index": 1,
+      "cat": "fashion",
+      "title": "8 Drops You Don't Want to Miss This Week",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/best-drops-december-week-5-neighborhood-carhartt-wip-nonnative",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fbest-drops-december-week-5-neighborhood-carhartt-wip-nonnative-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fbest-drops-december-week-5-neighborhood-carhartt-wip-nonnative-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "With another week upon us, we have yet another installment of our product drops series. This week’s lineup is all about Japan’s New Year first-sale rush, with every release below landing on January 2. NEIGHBORHOOD kicks …",
+      "published": "Wed, 30 Dec 2026 13:30:53"
+    },
+    {
+      "id": "eb1163f0c5",
+      "index": 2,
+      "cat": "fashion",
+      "title": "EVISU Brings Maximalist Osaka Craftsmanship to the Year of the Goat",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/evisu-year-of-the-goat-collection-lunar-new-year-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fevisu-year-of-the-goat-collection-lunar-new-year-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fevisu-year-of-the-goat-collection-lunar-new-year-release-info-1.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary EVISU celebrates Lunar New Year 2027 with a limited \"Year of the Goat\" collection.Features embroidered souvenir jackets and sweatshirt with gold and kamon details.Slated for early 2027 via flagships and online. E…",
+      "published": "Wed, 30 Dec 2026 08:39:49"
+    },
+    {
+      "id": "eaab37b016",
+      "index": 3,
+      "cat": "fashion",
+      "title": "BAPE® Closes Out 2026 With an Ode to Hip-Hop Culture",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/bape-closes-out-2026-with-an-ode-to-hip-hop-culture",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fbape-fw-2026-december-arrival-hip-hop-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fbape-fw-2026-december-arrival-hip-hop-release-info-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "BAPE® is officially closing out its Fall/Winter 2026 season with the December capsule, \"HIP-HOP ROOTS REIMAGINED.\" The release channels the bold energy of hip-hop culture into a winter lineup built around texture, volume…",
+      "published": "Wed, 30 Dec 2026 07:00:17"
+    },
+    {
+      "id": "a2a56b7abd",
+      "index": 4,
+      "cat": "fashion",
+      "title": "Billionaire Boys Club Is Shutting Down Its New York City and Miami Flagships",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/billionaire-boys-club-shutting-down-new-york-city-and-miami-flagships-stores",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fbillionaire-boys-club-shutting-down-new-york-city-and-miami-flagships-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fbillionaire-boys-club-shutting-down-new-york-city-and-miami-flagships-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary Billionaire Boys Club is closing its flagship stores in New York City and Miami in January 2027.Both brick-and-mortar spaces have served as key pillars of the brand's U.S. retail footprint for years.The label has…",
+      "published": "Wed, 30 Dec 2026 06:43:41"
+    },
+    {
+      "id": "8fac87a01f",
+      "index": 5,
+      "cat": "fashion",
+      "title": "Futura, Stüssy, Maharishi, and Carhartt Unite Again on a 20-Year-Old Classic",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/futura-stussy-mhi-by-maharishi-carhartt-fukuoka-chapter-exclusive-hoodie-collaboration-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Ffutura-stussy-mhi-by-maharishi-carhartt-fukuoka-chapter-exclusive-hoodie-collaboration-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Ffutura-stussy-mhi-by-maharishi-carhartt-fukuoka-chapter-exclusive-hoodie-collaboration-release-info-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary Four streetwear icons unite on a black zip-up hoodie stamped with co-branded logos throughout.Originally released in 2006 for Stüssy Fukuoka Chapter, the archival piece resurfaces for 2027.Tokyo's blue room bring…",
+      "published": "Wed, 30 Dec 2026 05:05:47"
+    },
+    {
+      "id": "42984d3379",
+      "index": 6,
+      "cat": "architecture",
+      "title": "ROAR brings neuroscience design, spatial rhythm and chicago heritage to law office",
+      "source": "Designboom Architecture",
+      "url": "https://www.designboom.com/readers/roar-white-case-law-office-chicago-interior-design/",
+      "images": [
+        "https://www.designboom.com/twitterimages/dbsub/413071/2026-12-28/redefining-the-legal-workplace-roars-neuroscience-informed-design-for-a-global-law-firm-in-chicago-1-6b324d26e756d.jpg",
+        "https://www.designboom.com/wp-content/dbsub/413071/2026-12-28/redefining-the-legal-workplace-roars-neuroscience-informed-design-for-a-global-law-firm-in-chicago-1-6b324d26e756d.jpg"
+      ],
+      "desc": "ROAR designs White and Case chicago office Stepping across the corporate floors designed by Dubai-based studio ROAR for White & Case feels more like moving through a layered portrait of Chicago than a typical law firm of…",
+      "published": "Wed, 30 Dec 2026 10:00:00"
+    },
+    {
+      "id": "42984d3379",
+      "index": 7,
+      "cat": "interior",
+      "title": "ROAR brings neuroscience design, spatial rhythm and chicago heritage to law office",
+      "source": "Designboom Interiors",
+      "url": "https://www.designboom.com/readers/roar-white-case-law-office-chicago-interior-design/",
+      "images": [
+        "https://www.designboom.com/twitterimages/dbsub/413071/2026-12-28/redefining-the-legal-workplace-roars-neuroscience-informed-design-for-a-global-law-firm-in-chicago-1-6b324d26e756d.jpg",
+        "https://www.designboom.com/wp-content/dbsub/413071/2026-12-28/redefining-the-legal-workplace-roars-neuroscience-informed-design-for-a-global-law-firm-in-chicago-1-6b324d26e756d.jpg"
+      ],
+      "desc": "ROAR designs White and Case chicago office Stepping across the corporate floors designed by Dubai-based studio ROAR for White & Case feels more like moving through a layered portrait of Chicago than a typical law firm of…",
+      "published": "Wed, 30 Dec 2026 10:00:00"
+    },
+    {
+      "id": "c6ff9fd57e",
+      "index": 8,
+      "cat": "ai_film",
+      "title": "With $90 off this upgraded office chair, 2027 can be the year you start sitting comfortably",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/deals/with-usd90-off-this-upgraded-office-chair-2027-can-be-the-year-you-start-sitting-comfortably",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/nfQfRck72TZiNrbqPEm693-2000-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/nfQfRck72TZiNrbqPEm693-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Wed, 30 Dec 2026 17:02:11"
+    },
+    {
+      "id": "d26826883f",
+      "index": 9,
+      "cat": "ai_film",
+      "title": "This brand responded brilliantly after people roasted its new logo design",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/this-brand-made-an-ingenious-comeback-after-people-roasted-its-new-logo-design",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/ejRfKMMFUvDPsGTU8QoTud-1000-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/ejRfKMMFUvDPsGTU8QoTud-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Wed, 30 Dec 2026 12:00:00"
+    },
+    {
+      "id": "afddf2a089",
+      "index": 10,
+      "cat": "ai_film",
+      "title": "Master how to draw a mouth with these simple steps",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/how-to/master-how-to-draw-a-mouth-with-these-simple-steps",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/Jm4oM4Xn29v9xw48MeQL7m-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/Jm4oM4Xn29v9xw48MeQL7m-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Wed, 30 Dec 2026 10:00:00"
+    },
+    {
+      "id": "4be517c6b3",
+      "index": 11,
+      "cat": "ai_film",
+      "title": "A year in review: 2026 was a strange year to be a digital artist, and AI wasn't the only reason",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/a-year-in-review-2026-was-a-strange-year-to-be-a-digital-artist-and-ai-wasnt-the-only-reason",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/cE6TxsNUGvuot837sGUs9A-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/cE6TxsNUGvuot837sGUs9A-1200-80.jpg"
+      ],
+      "desc": "<p>Ian Dean is Editor, Digital Arts & 3D at Creative Bloq, and the former editor of many leading magazines. These titles included ImagineFX, 3D World and leading video game title Official PlayStation Magazine. In his ear…",
+      "published": "Wed, 30 Dec 2026 10:00:00"
+    },
+    {
+      "id": "35eaedca1d",
+      "index": 12,
+      "cat": "ai_film",
+      "title": "The best print advert of 2026 saw Ikea subvert its own design formula",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/the-best-print-advert-of-2026-saw-ikea-subvert-its-own-design-formula",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/eqnRkW62Jybu6NPGpfWGbC-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/eqnRkW62Jybu6NPGpfWGbC-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Wed, 30 Dec 2026 08:00:00"
+    },
+    {
+      "id": "af9f48bb2d",
+      "index": 13,
+      "cat": "installation",
+      "title": "tomas schats comments through poetic humor and sculptural in a play on reality",
+      "source": "Designboom Art",
+      "url": "https://www.designboom.com/readers/tomas-schats-comments-through-poetic-humor-and-sculptural-in-a-play-on-reality/",
+      "images": [
+        "https://www.designboom.com/wp-content/dbsub/401815/2026-12-18/a-play-on-reality-5-6b2558b8200f1.jpg",
+        "https://www.designboom.com/wp-content/dbsub/401815/2026-12-18/a-play-on-reality-10-6b2558b82022c.jpg"
+      ],
+      "desc": "Tomas Schats in A Play on Reality With A Play on Reality, designer and sculptor Tomas Schats invites viewers to look twice at the familiar world around them. Creating sculptures alongside occasional functional objects, S…",
+      "published": "Wed, 30 Dec 2026 15:01:23"
+    }
+  ]
+}
