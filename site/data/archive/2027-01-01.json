@@ -1,0 +1,196 @@
+{
+  "date": "2027-01-01",
+  "updatedAt": "2027.01.01 00:53 CST",
+  "categories": [
+    {
+      "id": "fashion",
+      "name": "時尚設計",
+      "en": "Fashion Design",
+      "subtitle": "伸展台輪廓、材質實驗與服裝結構"
+    },
+    {
+      "id": "photography",
+      "name": "攝影",
+      "en": "Photography",
+      "subtitle": "光影敘事、當代肖像與底片質感"
+    },
+    {
+      "id": "graphic",
+      "name": "平面設計",
+      "en": "Graphic Design",
+      "subtitle": "純視覺品牌識別、包裝與排版作品（排除新聞、評論與研究）"
+    },
+    {
+      "id": "architecture",
+      "name": "建築設計",
+      "en": "Architecture",
+      "subtitle": "公共地標、量體雕塑與構造肌理"
+    },
+    {
+      "id": "interior",
+      "name": "室內設計",
+      "en": "Interior Design",
+      "subtitle": "空間動線、自然光與異材質對話"
+    },
+    {
+      "id": "mv",
+      "name": "MV 與短片創作",
+      "en": "Music Video & Film",
+      "subtitle": "鏡位調度、舞台光束與視覺節奏"
+    },
+    {
+      "id": "ai_film",
+      "name": "AI 影片",
+      "en": "AI Cinema",
+      "subtitle": "生成式短片敘事、超現實美術與光影氛圍"
+    },
+    {
+      "id": "installation",
+      "name": "裝置藝術",
+      "en": "Installation Art",
+      "subtitle": "空間介入、感官環境與公共雕塑"
+    }
+  ],
+  "items": [
+    {
+      "id": "30ecceea08",
+      "index": 1,
+      "cat": "fashion",
+      "title": "BAPE 2026: A Year of Cultural Domination, Iconic Collaborations and Global Expansion",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/bape-2026-a-year-of-cultural-domination-iconic-collaborations-and-global-expansion",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F26%2Finside-bapes-2026-global-takeover-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F26%2Finside-bapes-2026-global-takeover-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Since its 1993 inception in the heart of Harajuku , BAPE® has operated under a single ethos: challenge expectations, champion outliers, and elevate fearless expression. Throughout 2026, the Japanese streetwear titan has …",
+      "published": "Thu, 31 Dec 2026 08:12:55"
+    },
+    {
+      "id": "fe69b40fdf",
+      "index": 2,
+      "cat": "fashion",
+      "title": "Jacques Marie Mage's \"Moloko Velocet\" Is Made for ‘A Clockwork Orange’ Obsessives",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/stanley-kubrick-by-jacques-marie-mage-a-clockwork-orange-sunglasses-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2FtwSTANLEY-KUBRICK-BY-jacques-marie-mage-A-CLOCKWORK-ORANGE-Sunglasses-Release-Info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2FSTANLEY-KUBRICK-BY-jacques-marie-mage-A-CLOCKWORK-ORANGE-Sunglasses-Release-Info-1.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary Jacques Marie Mage's \"Moloko Velocet\" sunglasses take their cues from Stanley Kubrick's 1971 film 'A Clockwork Orange' and its antihero, Alex DeLargeThe solid 10mm acetate front has a narrow oblong lens opening, …",
+      "published": "Thu, 31 Dec 2026 07:59:06"
+    },
+    {
+      "id": "055a0f7c4f",
+      "index": 3,
+      "cat": "fashion",
+      "title": "GREGORY x BEAMS Reissue the Quilted \"DAY PACK 1977\" for Their 50th Anniversaries",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/gregory-x-beams-reissue-day-pack-1977-collab-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fgregory-x-beams-reissue-day-pack-1977-collab-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fgregory-x-beams-reissue-day-pack-1977-collab-release-info-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary GREGORY and BEAMS celebrate their 50th anniversaries with a special archival collection led by the \"DAY PACK 1977\".The reissue spotlights a quilted back panel, leather-like reinforcements, and historical logo tag…",
+      "published": "Thu, 31 Dec 2026 05:02:32"
+    },
+    {
+      "id": "b761e18b5a",
+      "index": 4,
+      "cat": "fashion",
+      "title": "Acne Studios Celebrates the Year of the Goat the Swedish Way",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/acne-studios-2027-chinese-new-year-collection-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Facne-studios-2027-chinese-new-year-collection-release-info-000tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Facne-studios-2027-chinese-new-year-collection-release-info-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Acne Studios rings in the 2027 Lunar New Year by bridging two festive traditions. While the goat symbolizes good fortune in Chinese culture, it also anchors year-end celebrations in Sweden. Inspired by the Julbock, Swede…",
+      "published": "Thu, 31 Dec 2026 04:12:22"
+    },
+    {
+      "id": "88b95ec99a",
+      "index": 5,
+      "cat": "fashion",
+      "title": "V.A. x ACRONYM® x ALIVEFORM Unveil the Modular \"J121VA-KI\" Jacket",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/va-acronym-aliveform-j121va-ki-jacket-collab-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fva-acronym-aliveform-j121va-ki-jacket-collab-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fva-acronym-aliveform-j121va-ki-jacket-collab-release-info-001.jpg?q=90&w=800&cbr=1&fit=max"
+      ],
+      "desc": "Summary V.A., ACRONYM®, and ALIVEFORM unite for a collaborative black jacket titled the \"J121VA-KI\".The modular garment combines a \"Nonshell\" construction with an adaptive storage system and a carabiner-mounted \"HR1-AF\" …",
+      "published": "Thu, 31 Dec 2026 04:04:02"
+    },
+    {
+      "id": "417b5419d7",
+      "index": 6,
+      "cat": "ai_film",
+      "title": "6 artists who inspired us to pick up a pencil in 2026",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/features/5-artists-who-inspired-us-to-pick-up-a-pencil-in-2026",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/4iskBT3HXUbVmRrZAvfyjU-2000-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/4iskBT3HXUbVmRrZAvfyjU-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Thu, 31 Dec 2026 14:00:00"
+    },
+    {
+      "id": "050648c304",
+      "index": 7,
+      "cat": "ai_film",
+      "title": "2026 was the year AI plagiarism became a real problem in art and design",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/r63J67npsv5ELaXHg49mAA-1000-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/r63J67npsv5ELaXHg49mAA-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Thu, 31 Dec 2026 13:00:00"
+    },
+    {
+      "id": "1ca552c440",
+      "index": 8,
+      "cat": "ai_film",
+      "title": "How to paint beautiful foliage with gouache",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/how-to/how-to-paint-beautiful-foliage-with-gouache",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/t2T8HJbjMTSh45DY3Hs7vN-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/t2T8HJbjMTSh45DY3Hs7vN-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Thu, 31 Dec 2026 10:00:00"
+    },
+    {
+      "id": "07914ca1a6",
+      "index": 9,
+      "cat": "ai_film",
+      "title": "The iPhone turns 20 in 2027 – here's why I won't be celebrating",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/features/the-iphone-turns-20-this-year-heres-why-i-wont-be-celebrating",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/jHEAwPzWPRSDoAxCx8wUd6-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/jHEAwPzWPRSDoAxCx8wUd6-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Thu, 31 Dec 2026 09:28:51"
+    },
+    {
+      "id": "2ef1c3e1c3",
+      "index": 10,
+      "cat": "ai_film",
+      "title": "There's an air of classic Disney to this artist's whimsical sketches",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/features/theres-an-air-of-classic-disney-to-this-artists-whimsical-sketches",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/Zvzsczr2hh3TpKPzjE2g7H-2000-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/Zvzsczr2hh3TpKPzjE2g7H-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Thu, 31 Dec 2026 09:00:00"
+    }
+  ]
+}
