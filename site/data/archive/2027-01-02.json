@@ -1,0 +1,167 @@
+{
+  "date": "2027-01-02",
+  "updatedAt": "2027.01.02 01:00 CST",
+  "categories": [
+    {
+      "id": "fashion",
+      "name": "時尚設計",
+      "en": "Fashion Design",
+      "subtitle": "伸展台輪廓、材質實驗與服裝結構"
+    },
+    {
+      "id": "photography",
+      "name": "攝影",
+      "en": "Photography",
+      "subtitle": "光影敘事、當代肖像與底片質感"
+    },
+    {
+      "id": "graphic",
+      "name": "平面設計",
+      "en": "Graphic Design",
+      "subtitle": "純視覺品牌識別、包裝與排版作品（排除新聞、評論與研究）"
+    },
+    {
+      "id": "architecture",
+      "name": "建築設計",
+      "en": "Architecture",
+      "subtitle": "公共地標、量體雕塑與構造肌理"
+    },
+    {
+      "id": "interior",
+      "name": "室內設計",
+      "en": "Interior Design",
+      "subtitle": "空間動線、自然光與異材質對話"
+    },
+    {
+      "id": "mv",
+      "name": "MV 與短片創作",
+      "en": "Music Video & Film",
+      "subtitle": "鏡位調度、舞台光束與視覺節奏"
+    },
+    {
+      "id": "ai_film",
+      "name": "AI 影片",
+      "en": "AI Cinema",
+      "subtitle": "生成式短片敘事、超現實美術與光影氛圍"
+    },
+    {
+      "id": "installation",
+      "name": "裝置藝術",
+      "en": "Installation Art",
+      "subtitle": "空間介入、感官環境與公共雕塑"
+    }
+  ],
+  "items": [
+    {
+      "id": "661ba7da37",
+      "index": 1,
+      "cat": "fashion",
+      "title": "The Barbican's 'Characters of Fashion' Exhibition Explores How Literature Shapes Style",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2027/1/barbican-art-gallery-characters-of-fashion-exhibition-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F01%2Fbarbican-art-gallery-characters-of-fashion-exhibition-info-000.jpg?cbr=1&q=90&w=1200&h=630&fit=crop"
+      ],
+      "desc": "Summary Opening at the Barbican Art Gallery in London, Characters of Fashion explores the relationship between literature and contemporary fashion.The exhibition moves from intimate upstairs vignettes of author archives …",
+      "published": "Fri, 01 Jan 2027 08:00:27"
+    },
+    {
+      "id": "bcb6a62870",
+      "index": 2,
+      "cat": "fashion",
+      "title": "ANCELLM and WISM's Aging Flight Jacket Comes in Faded Black and Beige",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/ancellm-wism-aging-flight-jacket-collaboration-release-info",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fancellm-wism-aging-flight-jacket-collaboration-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fancellm-wism-aging-flight-jacket-collaboration-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
+      ],
+      "desc": "Summary ANCELLM and WISM reunite for the collaborative AGING FLIGHT JACKET.Arriving in Beige and Black with signature artisanal distressing and washed patinas.Dropping on January 2, 2027, priced at ¥63,800 JPY (approx. $…",
+      "published": "Fri, 01 Jan 2027 04:00:24"
+    },
+    {
+      "id": "3c4742657a",
+      "index": 3,
+      "cat": "fashion",
+      "title": "OHTNYC’s T1 Windbreaker Reveals Flames Under a Camera Flash",
+      "source": "Hypebeast Fashion",
+      "url": "https://hypebeast.com/2026/12/t1-ohtnyc-starbound-triples-overdrive-windbreaker-seoul-pop-up",
+      "images": [
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fohtnyc-jinsol-woo-t1-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fohtnyc-jinsol-woo-t1-00.jpg?w=800&cbr=1&q=90&fit=max"
+      ],
+      "desc": "A camera flash reveals T1 ’s flame graphic on the black Overdrive Windbreaker. For the Thermal Red version, OHTNYC swapped light for heat, bringing out the esports team’s signature red as the fabric warms up. The two jac…",
+      "published": "Wed, 30 Dec 2026 03:50:26"
+    },
+    {
+      "id": "f019e85505",
+      "index": 4,
+      "cat": "ai_film",
+      "title": "With up to $400 off at Creality, 2027 is the year to finally take up 3D printing",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/deals/with-up-to-usd400-off-at-creality-2027-is-the-year-to-finally-take-up-3d-printing",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/R7TbfztoP96WkFUo4kKhTm-2000-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/R7TbfztoP96WkFUo4kKhTm-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Fri, 01 Jan 2027 15:00:00"
+    },
+    {
+      "id": "2587f4f0e0",
+      "index": 5,
+      "cat": "ai_film",
+      "title": "3 ways GTA 6’s shadow will shape game design in 2027, according to indie devs",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/news/3-ways-gta-6s-shadow-will-shape-game-design-in-2027-according-to-indie-devs",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/igTRyjuckgTniRGoWm9N6D-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/igTRyjuckgTniRGoWm9N6D-1200-80.jpg"
+      ],
+      "desc": "<p>Alan Wen is a freelance journalist writing about video games in the form of features, interview, previews, reviews and op-eds. Work has appeared in print including Edge, Official Playstation Magazine, GamesMaster, Gam…",
+      "published": "Fri, 01 Jan 2027 14:00:00"
+    },
+    {
+      "id": "3937cf6d80",
+      "index": 6,
+      "cat": "ai_film",
+      "title": "Sketchbook showcase: ballpoint drawings help this artist define his vision before moving to digital tools",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/features/inside-the-sketchbook-ballpoint-drawings-help-this-artist-define-his-vision-before-turning-to-digital-tools",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/EjPZGdd6ZcKRD9ZK44ENVQ-1147-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/EjPZGdd6ZcKRD9ZK44ENVQ-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Fri, 01 Jan 2027 13:00:00"
+    },
+    {
+      "id": "9d88c20a82",
+      "index": 7,
+      "cat": "ai_film",
+      "title": "'I want to be open to change, not allow it to paralyze me': New Year's resolutions with Lauren Wong Lee",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/features/i-want-to-be-open-to-change-not-allow-it-to-paralyze-me-new-years-resolutions-with-lauren-wong-lee",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/yJssng4b5Yq3w4TNA2cipA-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/yJssng4b5Yq3w4TNA2cipA-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Fri, 01 Jan 2027 12:00:00"
+    },
+    {
+      "id": "d5ca613a6a",
+      "index": 8,
+      "cat": "ai_film",
+      "title": "14 animated movies you'll want to watch in 2027",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/features/14-animated-movies-youll-want-to-watch-in-2027",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/8SfKq6uGDu9gKkEgQrc6R-2000-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/8SfKq6uGDu9gKkEgQrc6R-1200-80.jpg"
+      ],
+      "desc": "null",
+      "published": "Fri, 01 Jan 2027 11:00:00"
+    }
+  ]
+}
