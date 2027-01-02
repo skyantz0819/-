@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updatedAt": "2027.01.02 01:00 CST",
+  "updatedAt": "2027.01.02 23:55 CST",
   "categories": [
     {
       "id": "fashion",
@@ -53,115 +53,130 @@
   ],
   "items": [
     {
-      "id": "661ba7da37",
+      "id": "d47c13ff9f",
       "index": 1,
       "cat": "fashion",
-      "title": "The Barbican's 'Characters of Fashion' Exhibition Explores How Literature Shapes Style",
+      "title": "'Final Fantasy' Fuses Classic Japanese Art and Series Lore for Its 40th Anniversary Exhibition Collection",
       "source": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2027/1/barbican-art-gallery-characters-of-fashion-exhibition-info",
+      "url": "https://hypebeast.com/2027/1/final-fantasy-40th-anniversary-exhibition-goods-info",
       "images": [
-        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F01%2Fbarbican-art-gallery-characters-of-fashion-exhibition-info-000.jpg?cbr=1&q=90&w=1200&h=630&fit=crop"
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Ffinal-fantasy-40th-anniversary-exhibition-goods-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Ffinal-fantasy-40th-anniversary-exhibition-goods-info-000.jpg?w=800&cbr=1&q=90&fit=max"
       ],
-      "desc": "Summary Opening at the Barbican Art Gallery in London, Characters of Fashion explores the relationship between literature and contemporary fashion.The exhibition moves from intimate upstairs vignettes of author archives …",
-      "published": "Fri, 01 Jan 2027 08:00:27"
+      "desc": "Summary 'Final Fantasy' marks 40 years with a Japanese heritage capsule priced approx. $2 - $223 USD.Three sukajan jackets headline tapestries, haniwa plushies, apparel, and a 'Black Butler' crossover.The Tokyo National …",
+      "published": "Sat, 02 Jan 2027 04:00:17"
     },
     {
-      "id": "bcb6a62870",
+      "id": "fd15ef28f8",
       "index": 2,
       "cat": "fashion",
-      "title": "ANCELLM and WISM's Aging Flight Jacket Comes in Faded Black and Beige",
+      "title": "Kering Sent 157,000 Unsold Products for Recycling in 2025",
       "source": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/ancellm-wism-aging-flight-jacket-collaboration-release-info",
+      "url": "https://hypebeast.com/2027/1/kering-gucci-157000-unsold-products-shoes-recycling-disclosure-2025",
       "images": [
-        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fancellm-wism-aging-flight-jacket-collaboration-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
-        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fancellm-wism-aging-flight-jacket-collaboration-release-info-0.jpg?w=800&cbr=1&q=90&fit=max"
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F01%2Fkering-gucci-nyc-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F01%2Fkering-gucci-nyc-00.jpg?w=800&cbr=1&q=90&fit=max"
       ],
-      "desc": "Summary ANCELLM and WISM reunite for the collaborative AGING FLIGHT JACKET.Arriving in Beige and Black with signature artisanal distressing and washed patinas.Dropping on January 2, 2027, priced at ¥63,800 JPY (approx. $…",
-      "published": "Fri, 01 Jan 2027 04:00:24"
+      "desc": "Summary Kering reported sending 88.4 metric tons of unsold goods for recycling in 2025The group’s tally included 67,500 shoes and 53,600 leather goods For every five products Kering sent for recycling in 2025, roughly tw…",
+      "published": "Sat, 02 Jan 2027 00:31:34"
     },
     {
-      "id": "3c4742657a",
+      "id": "fe6acb9c5d",
       "index": 3,
       "cat": "fashion",
-      "title": "OHTNYC’s T1 Windbreaker Reveals Flames Under a Camera Flash",
+      "title": "House of Errors Celebrates Seven Years With a Whimsical Ode to Nature and Craft",
       "source": "Hypebeast Fashion",
-      "url": "https://hypebeast.com/2026/12/t1-ohtnyc-starbound-triples-overdrive-windbreaker-seoul-pop-up",
+      "url": "https://hypebeast.com/2027/1/house-of-errors-7th-anniversary-collection-release-info",
       "images": [
-        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fohtnyc-jinsol-woo-t1-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
-        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fohtnyc-jinsol-woo-t1-00.jpg?w=800&cbr=1&q=90&fit=max"
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2Fhouse-of-errors-7th-anniversary-collection-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+        "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2Fhouse-of-errors-7th-anniversary-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max"
       ],
-      "desc": "A camera flash reveals T1 ’s flame graphic on the black Overdrive Windbreaker. For the Thermal Red version, OHTNYC swapped light for heat, bringing out the esports team’s signature red as the fabric warms up. The two jac…",
-      "published": "Wed, 30 Dec 2026 03:50:26"
+      "desc": "Since launching House of Errors in 2020, London designer Fully has carved out a space for playful luxury outside the seasonal calendar. Now entering its seventh year, the label marks the milestone with an anniversary col…",
+      "published": "Fri, 01 Jan 2027 17:00:21"
     },
     {
-      "id": "f019e85505",
+      "id": "a837166101",
       "index": 4,
-      "cat": "ai_film",
-      "title": "With up to $400 off at Creality, 2027 is the year to finally take up 3D printing",
-      "source": "Creative Bloq AI",
-      "url": "https://www.creativebloq.com/deals/with-up-to-usd400-off-at-creality-2027-is-the-year-to-finally-take-up-3d-printing",
+      "cat": "architecture",
+      "title": "rotated wooden panels wrap public restroom by XBTW among trees in china",
+      "source": "Designboom Architecture",
+      "url": "https://www.designboom.com/architecture/rotated-wooden-panels-public-restroom-xbtw-office-trees-china/",
       "images": [
-        "https://cdn.mos.cms.futurecdn.net/R7TbfztoP96WkFUo4kKhTm-2000-80.jpg",
-        "https://cdn.mos.cms.futurecdn.net/R7TbfztoP96WkFUo4kKhTm-1200-80.jpg"
+        "https://www.designboom.com/wp-content/dbsub/465164/2026-11-24/shell-west-park-public-restroom-1-6b053003aac89.jpg",
+        "https://www.designboom.com/wp-content/dbsub/465164/2026-11-24/shell-west-park-public-restroom-6-6b053003aae17.jpg"
       ],
-      "desc": "null",
-      "published": "Fri, 01 Jan 2027 15:00:00"
+      "desc": "XBTW Office splits Public Restroom’s program into three volumes Located between a seaside café and a children’s playground in West Park at Longfor Puti Coast in Yantai, China , the West Park Public Restroom by XBTW Offic…",
+      "published": "Sat, 02 Jan 2027 09:15:54"
     },
     {
-      "id": "2587f4f0e0",
+      "id": "688ca40092",
       "index": 5,
       "cat": "ai_film",
-      "title": "3 ways GTA 6’s shadow will shape game design in 2027, according to indie devs",
+      "title": "The evolution of the MacBook: How Apple changed the way we use computers",
       "source": "Creative Bloq AI",
-      "url": "https://www.creativebloq.com/news/3-ways-gta-6s-shadow-will-shape-game-design-in-2027-according-to-indie-devs",
+      "url": "https://www.creativebloq.com/buying-guides/the-evolution-of-the-macbook-how-apple-changed-the-way-we-use-computers",
       "images": [
-        "https://cdn.mos.cms.futurecdn.net/igTRyjuckgTniRGoWm9N6D-1920-80.jpg",
-        "https://cdn.mos.cms.futurecdn.net/igTRyjuckgTniRGoWm9N6D-1200-80.jpg"
+        "https://cdn.mos.cms.futurecdn.net/JMX2eeTHojX7f8URmBNvu9-1000-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/JMX2eeTHojX7f8URmBNvu9-1200-80.jpg"
       ],
-      "desc": "<p>Alan Wen is a freelance journalist writing about video games in the form of features, interview, previews, reviews and op-eds. Work has appeared in print including Edge, Official Playstation Magazine, GamesMaster, Gam…",
-      "published": "Fri, 01 Jan 2027 14:00:00"
+      "desc": "null",
+      "published": "Sat, 02 Jan 2027 15:00:00"
     },
     {
-      "id": "3937cf6d80",
+      "id": "d950ecda22",
       "index": 6,
       "cat": "ai_film",
-      "title": "Sketchbook showcase: ballpoint drawings help this artist define his vision before moving to digital tools",
+      "title": "Can indie games survive 2027? Developers fear AI slop is burying creativity",
       "source": "Creative Bloq AI",
-      "url": "https://www.creativebloq.com/features/inside-the-sketchbook-ballpoint-drawings-help-this-artist-define-his-vision-before-turning-to-digital-tools",
+      "url": "https://www.creativebloq.com/news/can-indie-games-survive-2027-developers-fear-ai-slop-is-burying-creativity",
       "images": [
-        "https://cdn.mos.cms.futurecdn.net/EjPZGdd6ZcKRD9ZK44ENVQ-1147-80.jpg",
-        "https://cdn.mos.cms.futurecdn.net/EjPZGdd6ZcKRD9ZK44ENVQ-1200-80.jpg"
+        "https://cdn.mos.cms.futurecdn.net/yXtc9dDpCooTj5tXErDKaA-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/yXtc9dDpCooTj5tXErDKaA-1200-80.jpg"
       ],
-      "desc": "null",
-      "published": "Fri, 01 Jan 2027 13:00:00"
+      "desc": "<p>Alan Wen is a freelance journalist writing about video games in the form of features, interview, previews, reviews and op-eds. Work has appeared in print including Edge, Official Playstation Magazine, GamesMaster, Gam…",
+      "published": "Sat, 02 Jan 2027 14:00:00"
     },
     {
-      "id": "9d88c20a82",
+      "id": "bc99496f48",
       "index": 7,
       "cat": "ai_film",
-      "title": "'I want to be open to change, not allow it to paralyze me': New Year's resolutions with Lauren Wong Lee",
+      "title": "Futura turns 100 in 2027, so why does the font still look so modern?",
       "source": "Creative Bloq AI",
-      "url": "https://www.creativebloq.com/features/i-want-to-be-open-to-change-not-allow-it-to-paralyze-me-new-years-resolutions-with-lauren-wong-lee",
+      "url": "https://www.creativebloq.com/news/futura-turns-100-in-2027-so-why-does-the-font-still-look-so-modern",
       "images": [
-        "https://cdn.mos.cms.futurecdn.net/yJssng4b5Yq3w4TNA2cipA-1920-80.jpg",
-        "https://cdn.mos.cms.futurecdn.net/yJssng4b5Yq3w4TNA2cipA-1200-80.jpg"
+        "https://cdn.mos.cms.futurecdn.net/WyPdRg8j7fbQe5ZGnWngxP-1652-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/WyPdRg8j7fbQe5ZGnWngxP-1200-80.jpg"
       ],
       "desc": "null",
-      "published": "Fri, 01 Jan 2027 12:00:00"
+      "published": "Sat, 02 Jan 2027 11:04:47"
     },
     {
-      "id": "d5ca613a6a",
+      "id": "acdd407d4a",
       "index": 8,
       "cat": "ai_film",
-      "title": "14 animated movies you'll want to watch in 2027",
+      "title": "How to draw a head on an angle",
       "source": "Creative Bloq AI",
-      "url": "https://www.creativebloq.com/features/14-animated-movies-youll-want-to-watch-in-2027",
+      "url": "https://www.creativebloq.com/how-to/how-to-draw-a-head-on-an-angle",
       "images": [
-        "https://cdn.mos.cms.futurecdn.net/8SfKq6uGDu9gKkEgQrc6R-2000-80.jpg",
-        "https://cdn.mos.cms.futurecdn.net/8SfKq6uGDu9gKkEgQrc6R-1200-80.jpg"
+        "https://cdn.mos.cms.futurecdn.net/ShL5YNYsyCWSjJsmQ8FNJT-1920-80.jpg",
+        "https://cdn.mos.cms.futurecdn.net/ShL5YNYsyCWSjJsmQ8FNJT-1200-80.jpg"
       ],
       "desc": "null",
-      "published": "Fri, 01 Jan 2027 11:00:00"
+      "published": "Sat, 02 Jan 2027 10:00:00"
+    },
+    {
+      "id": "2257f908ad",
+      "index": 9,
+      "cat": "ai_film",
+      "title": "Don't get FOMO: 3 essential design events to add to your 2027 calendar",
+      "source": "Creative Bloq AI",
+      "url": "https://www.creativebloq.com/features/dont-get-fomo-3-essential-design-events-to-add-to-your-2027-calendar",
+      "images": [
+        "https://cdn.mos.cms.futurecdn.net/yMxWMeFFoZDeabk35cpDcM-2500-80.png",
+        "https://cdn.mos.cms.futurecdn.net/yMxWMeFFoZDeabk35cpDcM-1200-80.png"
+      ],
+      "desc": "null",
+      "published": "Fri, 01 Jan 2027 10:00:00"
     }
   ]
 }
